@@ -12,8 +12,8 @@ const share = origin + "/brand/orbilect-seo-social.jpg";
 const organizationId = origin + "/#organization";
 const websiteId = origin + "/#website";
 
-const homeTitle = "SEO & Digital Marketing Services - Orbilect SEO";
-const homeDescription = "Orbilect SEO, a product of Orbilect Labs, helps businesses grow with SEO, PPC, content, ecommerce services and website design. Request a free SEO audit.";
+const homeTitle = "Orbilect SEO | SEO & Digital Marketing Services";
+const homeDescription = "Grow qualified traffic and enquiries with Orbilect SEO. Explore SEO, PPC, content, ecommerce and website design services. Request a free SEO audit.";
 const entries: Record<string, [title: string, description: string]> = {
   "/": [homeTitle, homeDescription],
   "/privacy-policy": ["Privacy Policy", "How Orbilect SEO handles enquiries, cookies, newsletter subscriptions, and privacy requests."],
@@ -22,7 +22,7 @@ const entries: Record<string, [title: string, description: string]> = {
   "/our-team": ["Our team", "Meet Orbilect SEO’s leadership, delivery specialists and support teams, and see how they work together across search, design and development."],
   "/corporate-social-responsibility": ["Corporate Social Responsibility", "Explore the principles that guide Orbilect SEO’s approach to people, accessibility, and responsible operations."],
   "/media-pr-relations": ["Media & PR Relations", "Contact Orbilect SEO for press enquiries, interviews, expert commentary, and brand asset requests."],
-  "/about": ["About Orbilect SEO", "Meet the Orbilect Labs team behind Orbilect SEO and see how we plan search, paid marketing, website design and conversion work."],
+  "/about": ["About Us", "Meet the Orbilect Labs team behind Orbilect SEO and see how we plan search, paid marketing, website design and conversion work."],
   "/blogs": ["SEO & Digital Marketing Blog", "Read practical Orbilect SEO guides on search indexing, XML sitemaps, ecommerce SEO, Google Business Profile, website performance, and paid search."],
   "/services": ["Explore SEO & Digital Marketing Services", "Explore technical SEO, on-page SEO, off-page SEO, ecommerce SEO, PPC management, content strategy, and website redesign for your business."],
   "/website-design-gallery": ["Website Design Gallery & Landing Page Inspiration", "Explore responsive website and landing page designs across twelve industries. Discover a visual direction for your custom website redesign with Orbilect SEO."],
@@ -39,13 +39,13 @@ const entries: Record<string, [title: string, description: string]> = {
   "/industries/manufacturing": ["Manufacturing SEO & Website Design Services", "Help engineers and procurement teams find your capabilities, technical specifications, and products."],
   "/industries/real-estate": ["Real Estate SEO & Website Design Services", "Connect buyers and tenants with relevant properties, neighbourhood guides, and local agents through organic search."],
   "/industries/ecommerce": ["SEO for Ecommerce Brands & Online Retailers", "See how Orbilect SEO helps online retailers improve product discovery, organize category pages, and guide shoppers from search to checkout."],
-  "/reviews": ["Reviews and Online Reputation | Orbilect SEO", "Share honest feedback about Orbilect SEO services and learn how accurate listings and genuine reviews help businesses earn trust and improve."],
+  "/reviews": ["Reviews & Online Reputation", "Share honest feedback about Orbilect SEO services and learn how accurate listings and genuine reviews help businesses earn trust and improve."],
   "/pricing": ["SEO & Digital Marketing Pricing", "Compare Orbilect SEO plans and see how scope, technical work, content, and campaign management affect the investment for your business."],
-  "/contact": ["Contact Orbilect SEO", "Talk with Orbilect SEO about search visibility, paid search, or a website redesign. Share your project goals and request a tailored proposal."],
+  "/contact": ["Contact Us", "Talk with Orbilect SEO about search visibility, paid search, or a website redesign. Share your project goals and request a tailored proposal."],
   "/how-free-audit-works": ["How a Free SEO Audit Works", "See what Orbilect SEO checks in a free SEO audit, including crawlability, indexing, priority pages, and opportunities for qualified search traffic."],
   "/how-we-work": ["Our SEO Process", "See how Orbilect SEO scopes the work, prioritizes technical and content changes, measures progress, and reports on qualified traffic and enquiries."],
   "/staffing": ["Offshore SEO & Digital Marketing Staffing", "Build a dedicated team for SEO, content, paid media, or analytics. Explore specialist roles and how Orbilect SEO scopes staffing and onboarding."],
-  "/newsroom": ["Orbilect SEO Newsroom", "Read company announcements, product briefings, and updates from Orbilect SEO and Orbilect Labs."],
+  "/newsroom": ["Newsroom", "Read company announcements, product briefings, and updates from Orbilect SEO and Orbilect Labs."],
   "/services/on-page-seo": ["On-Page SEO Services", "Improve page titles, headings, internal links, content, and search intent alignment so customers can find the right page and act on it."],
   "/services/off-page-seo": ["Off-Page SEO Services", "Review backlink quality, reclaim useful links, clean up citations, and plan relevant outreach to strengthen your visibility beyond your own website."],
   "/services/technical-seo": ["Technical SEO Audit & Services", "Identify crawl and indexing barriers, audit redirects and canonicals, and prioritize improvements to site structure, performance, and structured data."],
@@ -68,12 +68,16 @@ const entries: Record<string, [title: string, description: string]> = {
 };
 
 function unbranded(title: string) {
-  return title.replace(/\s*(?:\||[–—-])\s*Orbilect SEO\s*$/i, "");
+  return title.trim()
+    .replace(/^Orbilect SEO\s*(?:[|:–—-])\s*/i, "")
+    .replace(/\s*(?:[|:–—-])\s*Orbilect SEO\s*$/i, "")
+    .trim();
 }
 
+/** One shared brand-first format for HTML, social tags and WebPage names. */
 export function brandedTitle(title: string) {
-  const clean = unbranded(title).replace(/^Orbilect SEO\s*(?:\||[–—-])\s*/i, "");
-  return /orbilect seo/i.test(clean) ? clean : clean + " - " + brand;
+  const clean = unbranded(title);
+  return clean === brand || !clean ? brand : brand + " | " + clean;
 }
 
 export function pageSeo(route: string, previous: Metadata = {}): Metadata {
@@ -112,7 +116,7 @@ export function pageSeo(route: string, previous: Metadata = {}): Metadata {
 export const rootSeo: Metadata = {
   other: { "p:domain_verify": "8f47ab891c7e7cbb82e98425d42ab607" },
   metadataBase: new URL(origin),
-  title: { default: homeTitle, template: "%s - Orbilect SEO" },
+  title: { default: homeTitle, template: "Orbilect SEO | %s" },
   description: homeDescription,
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
 };
@@ -182,7 +186,7 @@ export function articleSchema(post: Article, description = post.summary) {
   const url = siteUrl(blogPath(post.slug));
   return {
     "@context": "https://schema.org", "@type": "BlogPosting", "@id": url + "#article",
-    url, mainEntityOfPage: { "@type": "WebPage", "@id": url },
+    url, mainEntityOfPage: { "@type": "WebPage", "@id": url + "#webpage" },
     headline: post.title, description, datePublished: post.publishedAt,
     articleSection: post.category,
     author: { "@type": "Person", name: post.author.name },
