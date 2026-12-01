@@ -1,9 +1,6 @@
 // Separate documents preserve each vendor's DOMContentLoaded lifecycle and keep
 // third-party widget CSS out of the Orbilect page. Only fixed, known snippets run.
 const snippets = {
-  designrush: `<script src="https://www.designrush.com/topbest/js/widgets/agency-reviews.js" defer></script>
-    <div data-designrush-widget data-agency-id="134835" data-style="light" aria-label="DesignRush agency reviews section"></div>
-    <noscript><a href="https://www.designrush.com/agency/profile/orbilect-seo#reviews" target="_blank" rel="noopener noreferrer">REVIEW US ON DESIGNRUSH</a></noscript>`,
   trustpilot: `<script src="https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js" async></script>
     <div class="trustpilot-widget" data-locale="en-US" data-template-id="56278e9abfbbba0bdcd568bc" data-businessunit-id="6afca9d43fa55677fa4ee43a" data-style-height="52px" data-style-width="100%">
       <a href="https://www.trustpilot.com/review/orbilectseo.com" target="_blank" rel="noopener noreferrer">Trustpilot</a>
@@ -24,14 +21,22 @@ const snippets = {
 
 export async function GET(request: Request, { params }: { params: Promise<{ provider: string }> }) {
   const { provider } = await params;
+  // Compatibility for cached pages still pointing to the retired live widget.
+  // Never fetch a vendor, execute its scripts or open a nested iframe here.
+  if (provider === "designrush") return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Orbilect SEO on DesignRush</title><style>html,body{margin:0;background:transparent;color:#fff;font-family:Arial,sans-serif}a{display:flex;align-items:center;gap:12px;padding:18px;color:inherit;text-decoration:none}img{width:32px;height:32px;border-radius:6px}strong,small{display:block}small{margin-top:4px;color:#c7cbd3}a:focus-visible,a:hover{color:#004aad}</style></head><body><a href="https://www.designrush.com/agency/profile/orbilect-seo#reviews" target="_blank" rel="noopener noreferrer"><img src="/review-platforms/designrush.png" alt="" width="32" height="32"><span><strong>DesignRush</strong><small>Agency profile</small></span></a></body></html>`, {
+    headers: {
+      "Content-Type": "text/html; charset=utf-8",
+      "Cache-Control": "public, max-age=300, s-maxage=86400, stale-while-revalidate=604800",
+      "X-Robots-Tag": "noindex, nofollow", "X-Content-Type-Options": "nosniff",
+      "X-Orbilect-Widget-Mode": "local-static-v24",
+      "Content-Security-Policy": "default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; frame-ancestors 'self'; base-uri 'none'; form-action 'none'",
+    },
+  });
   if (!Object.prototype.hasOwnProperty.call(snippets, provider)) return new Response("Not found", { status: 404 });
-  const footer = provider === "designrush" && new URL(request.url).searchParams.get("theme") === "footer";
-  const snippet = footer
-    ? snippets.designrush.replace('data-style="light"', 'data-style="dark"')
-    : snippets[provider as keyof typeof snippets];
+  const snippet = snippets[provider as keyof typeof snippets];
   return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Orbilect SEO reviews</title><style>
     *{box-sizing:border-box}html,body{margin:0;min-width:0;background:#fff;color:#445267;font-family:Arial,sans-serif}body{padding:12px;min-height:200px;display:grid;align-content:center;gap:10px}body>div{max-width:100%;min-width:0}img,iframe{max-width:100%}iframe{border:0}a{color:#004aad}.fallback{font-size:12px;line-height:1.5;text-align:center}
-    ${footer ? 'html,body{background:transparent;color:#d1d7e1}body{padding:0;min-height:140px;height:140px;gap:0}body>div{display:flex;justify-content:center;align-items:center}a{color:#7aaff5}' : ''}
+
     </style></head><body>${snippet}</body></html>`, {
     headers: {
       "Content-Type": "text/html; charset=utf-8",
