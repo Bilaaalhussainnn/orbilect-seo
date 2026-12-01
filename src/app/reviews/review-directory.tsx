@@ -1,11 +1,10 @@
 import Image from "@/components/optimized-image";
 import { ArrowUpRight, Star } from "lucide-react";
 import { reviewPlatforms } from "@/lib/review-platforms";
-import { ReviewEmbed } from "./review-embed";
 import { directoryEntries } from "./review-directory-data";
 import styles from "./reviews.module.css";
 
-type Profile = { reviewUrl?: string; embedUrl?: string };
+type Profile = { reviewUrl?: string };
 
 export default function ReviewDirectory({ profiles }: { profiles: Map<string, Profile> }) {
   return <ul className={styles.cards} role="list">
@@ -22,13 +21,11 @@ export default function ReviewDirectory({ profiles }: { profiles: Map<string, Pr
           <span className={styles.reviewStatus}>Business profile and reviews</span>
           <span className={styles.profileCta}><span className={styles.profileArrow} aria-hidden="true">↗</span>Visit our profile</span>
         </a>
-        {profile?.embedUrl && <details className={styles.badgeDetails}><summary>Show reviews</summary><div className={styles.widgetSlot}><ReviewEmbed label={label} url={profile.embedUrl} /></div></details>}
       </li>;
       return <li id={"review-" + platform.id} key={platform.id} className={`${styles.card} ${styles.directoryCard} ${styles.accountCard}`}>
         <h3 className={styles.directoryTitle}>{label}</h3>
         {href ? <a className={styles.logoBox} href={href} target="_blank" rel="noopener noreferrer" aria-label={"Visit " + label + " (opens in a new tab)"}>{logo}</a> : <div className={styles.logoBox}>{logo}</div>}
         <div className={styles.cardFooter}>{href ? <a href={href} target="_blank" rel="noopener noreferrer">View profile and reviews<ArrowUpRight size={15} aria-hidden="true" /></a> : <p>Profile link coming soon</p>}</div>
-        {profile?.embedUrl && <details className={styles.badgeDetails}><summary>Show reviews</summary><div className={styles.widgetSlot}><ReviewEmbed label={label} url={profile.embedUrl} /></div></details>}
       </li>;
     })}
     {directoryEntries.map(entry => {

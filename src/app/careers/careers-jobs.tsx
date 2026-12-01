@@ -1,27 +1,12 @@
 "use client";
 
-import { useEffect, useRef, type PointerEvent } from "react";
+import { type PointerEvent } from "react";
 import { ArrowUpRight, BriefcaseBusiness, Check, FileText, Search, Sparkles } from "lucide-react";
 import styles from "./careers-jobs.module.css";
 
 const jobsUrl = "https://www.mustakbil.com/ws/embed/jobs/142737";
 
 export default function CareersJobs() {
-  const frame = useRef<HTMLIFrameElement>(null);
-
-  useEffect(() => {
-    function resize(event: MessageEvent) {
-      if (!/^https:\/\/[a-z]+\.mustakbil\.com$/.test(event.origin) ||
-          event.source !== frame.current?.contentWindow ||
-          !event.data || event.data.type !== "mustakbil-jobs-height") return;
-      const height = event.data.height;
-      if (typeof height !== "number" || !Number.isFinite(height) || height <= 0) return;
-      if (frame.current) frame.current.style.height = `${Math.min(20000, Math.max(240, Math.ceil(height)))}px`;
-    }
-    window.addEventListener("message", resize);
-    return () => window.removeEventListener("message", resize);
-  }, []);
-
   function move(event: PointerEvent<HTMLDivElement>) {
     if (event.pointerType !== "mouse" || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const box = event.currentTarget.getBoundingClientRect();
@@ -73,9 +58,7 @@ export default function CareersJobs() {
             <div><p className={styles.boardEyebrow}>Find your fit</p><h3>Current opportunities</h3></div>
             <a href={jobsUrl} target="_blank" rel="noopener noreferrer">Open jobs on Mustakbil <ArrowUpRight size={16} aria-hidden="true" /><span className={styles.srOnly}> (opens in a new tab)</span></a>
           </div>
-          <iframe ref={frame} src={jobsUrl} title="Jobs at Orbilect SEO" loading="lazy"
-            className={styles.frame} data-mustakbil-jobs="" />
-          <p className={styles.boardNote}>Job listings and applications are provided by Mustakbil. If the board doesn’t load, use the link above to open it directly.</p>
+          <p className={styles.boardNote}>View current vacancies and submit your application directly on Mustakbil using the link above.</p>
         </div>
       </div>
     </section>

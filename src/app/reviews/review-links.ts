@@ -1,14 +1,7 @@
 import "server-only";
 import { googleBusinessProfileUrl, reviewPlatforms } from "@/lib/review-platforms";
 
-type ReviewProfile = { reviewUrl?: string; embedUrl?: string };
-const widgetHosts: Record<string, readonly string[]> = {
-  trustpilot: ["widget.trustpilot.com"],
-  reviewsio: ["widget.reviews.io"],
-  techbehemoths: ["techbehemoths.com", "www.techbehemoths.com"],
-  designrush: ["designrush.com", "www.designrush.com"],
-  clutch: ["widget.clutch.co"],
-};
+type ReviewProfile = { reviewUrl?: string };
 
 function validUrl(value: unknown, hosts: readonly string[], allowSubdomains = false) {
   if (typeof value !== "string") return;
@@ -29,8 +22,7 @@ export function configuredReviewProfiles() {
       const entry = input?.[id];
       const reviewUrl = validUrl(entry?.reviewUrl, domains, true);
       if (!reviewUrl) continue;
-      const embedUrl = validUrl(entry?.embedUrl, widgetHosts[id] ?? []);
-      profiles.set(id, { reviewUrl, embedUrl });
+      profiles.set(id, { reviewUrl });
     }
   } catch {}
   return profiles;

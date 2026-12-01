@@ -39,7 +39,7 @@ export function InvestmentRanges({ groups, globe }: { groups: Group[]; globe: Re
     }
 
     setStatus("Loading " + code + " exchange rates…");
-    request.current ??= fetch("/api/pricing-rates").then(async (response) => {
+    request.current ??= fetch("/api/pricing-rates", { signal: AbortSignal.timeout(8000) }).then(async (response) => {
       if (!response.ok) throw new Error("Rate request failed");
       return await response.json() as Rates;
     }).finally(() => { request.current = null; });

@@ -102,7 +102,7 @@ Find your fit
 
 [Open jobs on Mustakbil (opens in a new tab)](https://www.mustakbil.com/ws/embed/jobs/142737)
 
-Job listings and applications are provided by Mustakbil. If the board doesn’t load, use the link above to open it directly.
+View current vacancies and submit your application directly on Mustakbil using the link above.
 
 Hiring process
 
