@@ -1,4 +1,4 @@
-// Public profile snapshots checked on 24 November 2026. Never combine providers' ratings.
+// Public profile snapshots carry individual check dates. Never combine providers' ratings.
 export type DirectoryEntry = {
   id: string; label: string; mark: string; href: string;
   rating?: { value: number; count: number; checkedAt: string };
@@ -7,7 +7,7 @@ export type DirectoryEntry = {
 export const directoryEntries: readonly DirectoryEntry[] = [
   { id: "trustpilot", label: "Trustpilot", mark: "trustpilot.svg", href: "https://www.trustpilot.com/review/orbilectseo.com", noReviews: true },
   { id: "designrush", label: "DesignRush", mark: "designrush.png", href: "https://www.designrush.com/agency/profile/orbilect-seo#reviews" },
-  { id: "techbehemoths", label: "TechBehemoths", mark: "techbehemoths.png", href: "https://techbehemoths.com/company/orbilect-seo", rating: { value: 5, count: 1, checkedAt: "2026-11-24" } },
+  { id: "techbehemoths", label: "TechBehemoths", mark: "techbehemoths.png", href: "https://techbehemoths.com/company/orbilect-seo", rating: { value: 4.8, count: 3, checkedAt: "2026-12-02" } },
   { id: "clutch", label: "Clutch", mark: "clutch.png", href: "https://clutch.co/profile/orbilect-seo", noReviews: true },
   { id: "goodfirms", label: "GoodFirms", mark: "goodfirms.png", href: "https://www.goodfirms.co/company/orbilect-seo", noReviews: true },
   // Retain the existing platform where an Orbilect SEO profile has not been supplied.

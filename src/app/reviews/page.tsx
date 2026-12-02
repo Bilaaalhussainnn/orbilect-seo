@@ -8,9 +8,7 @@ import { pageSeo } from "@/lib/orbilect-search";
 import { proposalFormHref } from "@/lib/leads/sources";
 import { reviewsPath } from "@/lib/review-platforms";
 import { ServiceHero, type ServiceScene } from "../services/_components/service-story";
-import { ReviewPlatformDisplay } from "./review-platform-display";
-import { configuredReviewProfiles } from "./review-links";
-import ReviewDirectory from "./review-directory";
+import ReviewSection from "@/components/reviews/review-section";
 import styles from "./reviews.module.css";
 
 export const metadata = pageSeo(reviewsPath);
@@ -22,7 +20,6 @@ const scenes = [
 ] satisfies ServiceScene[];
 
 export default function ReviewsPage() {
-  const profiles = configuredReviewProfiles();
   const feedback = proposalFormHref("Service Review", "I’d like to share private feedback about the Orbilect SEO services I received.");
   return (
     <main>
@@ -38,26 +35,9 @@ export default function ReviewsPage() {
             <p>Online reputation management is the work of keeping your public information accurate, responding to genuine feedback, and fixing the problems it reveals. Just like our clients, we have a reputation to earn and maintain.</p>
             <p>Share any honest experience with our services. Helpful details include the work we delivered, how we communicated, and what we could do better. Keep confidential project details out of public reviews.</p>
           </header>
-          <ReviewPlatformDisplay size="large" exclude={["yelp", "reviewsio", "bbb"]} />
         </div>
       </section>
-      <section id="review-platforms" className={`${styles.section} ${styles.directory}`} aria-labelledby="review-directory-title">
-        <div className={styles.wrap}>
-          <div className={styles.feedbackHeader}>
-            <header className={styles.header}>
-              <p data-site-eyebrow="">Service feedback</p>
-              <h2 id="review-directory-title">Choose where to <span>share your experience</span></h2>
-              <p>Use an available public review link or send feedback directly to our team.</p>
-            </header>
-            <div className={styles.feedbackAction}>
-              <div className={styles.feedbackArt} aria-hidden="true"><MessageSquare size={24} strokeWidth={1.65} /></div>
-              <Link href={feedback} data-orbilect-cta="black" className={styles.cta}><span data-orbilect-cta-icon="" aria-hidden="true" />Send private feedback</Link>
-            </div>
-          </div>
-
-          <ReviewDirectory profiles={profiles} />
-        </div>
-      </section>
+      <ReviewSection directory feedbackHref={feedback} />
       <section id="review-transparency" className={styles.section} aria-labelledby="transparency-title">
         <div className={styles.wrap}>
           <div className={styles.transparency}>

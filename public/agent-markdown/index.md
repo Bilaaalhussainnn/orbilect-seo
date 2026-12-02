@@ -400,30 +400,36 @@ Our presence worldwide
 
 Select a city for its address and contact options.
 
-Online reputation management
+Reviews & reputation
 
-## Reviews matter
+## Real experiences.Shared openly.
 
-What people find about your business can shape whether they contact you. Accurate listings and honest reviews build confidence and show where the customer experience can improve.
+Get to know Orbilect SEO through independent agency profiles and client feedback. Explore our work, read the experiences behind the reviews, and decide what matters to your business.
 
-### Make the right business easy to find
+[Explore our reviews](https://orbilectseo.com/reviews)
 
-Check what appears when people search for your brand. Correct outdated links and conflicting business details so customers find the right destination.
+- [### Trustpilot Explore our Trustpilot profile and share your experience with Orbilect SEO.](https://www.trustpilot.com/review/orbilectseo.com)
+- [### Clutch Explore our services and company information on Clutch.](https://clutch.co/profile/orbilect-seo)
+- [### GoodFirms Find Orbilect SEO on GoodFirms and share feedback about your project.](https://www.goodfirms.co/company/orbilect-seo)
+- [### Google Business Profile Find Orbilect SEO on Google and share feedback about your experience.](https://www.google.com/maps/search/?api=1&query=Orbilect%20SEO&query_place_id=ChIJQTaQVpRZwokRhRWr4hTB_po)
+- ### Bing Business Account
 
-[Explore reviews and leave feedback](https://orbilectseo.com/reviews#review-platforms)
+  Our Bing business profile link will appear here when it is available.
+- [### DesignRush Discover Orbilect SEO on DesignRush and explore our agency profile.](https://www.designrush.com/agency/profile/orbilect-seo#reviews)
+- [### TechBehemoths **4.8**3 reviews Read client feedback about Orbilect SEO on TechBehemoths.](https://techbehemoths.com/company/orbilect-seo)
+- [### TrustRadius Explore the TrustRadius directory for business software and services.](https://www.trustradius.com/)
+- [### RightFirms Visit our RightFirms profile to explore agency information and reviews.](https://www.rightfirms.co/company/orbilect-seo)
+- [### Techreviewer Explore Orbilect SEO’s company profile on Techreviewer.](https://techreviewer.co/companies/orbilect-seo)
+- [### TrueFirms Find our company profile and service information on TrueFirms.](https://www.truefirms.co/company/Orbilect-SEO/4364)
+- [### SmartCustomer Share your experience with Orbilect SEO on SmartCustomer.](https://www.smartcustomer.com/reviews/orbilectseo.com)
+- [### FindBestFirms Explore our digital services and agency profile on FindBestFirms.](https://findbestfirms.com/company/orbilect-seo/)
+- [### SelectedFirms Discover our agency profile and SEO services on SelectedFirms.](https://selectedfirms.co/agency/orbilect-seo)
+- [### Agency Spotter Explore Orbilect SEO’s agency profile on Agency Spotter.](https://www.agencyspotter.com/orbilect-seo)
+- [### Trusted IT Firms Find our services and company information on Trusted IT Firms.](https://trusteditfirms.com/company/orbilect-seo/)
+- [### AgencyListed Discover Orbilect SEO’s agency listing on AgencyListed.](https://agencylisted.com/agencies/orbilect-seo)
+- [### SEMfirms Explore our search marketing services and company profile on SEMfirms.](https://www.semfirms.com/profile/orbilect-seo)
 
-- [Google Business Profile](https://orbilectseo.com/reviews#review-google)
-- [Bing Business Account](https://orbilectseo.com/reviews#review-bing)
-- [Yelp](https://orbilectseo.com/reviews#review-platforms)
-- [Trustpilot](https://orbilectseo.com/reviews#review-trustpilot)
-- [DesignRush](https://orbilectseo.com/reviews#review-designrush)
-- [TechBehemoths](https://orbilectseo.com/reviews#review-techbehemoths)
-- [Clutch](https://orbilectseo.com/reviews#review-clutch)
-- [GoodFirms](https://orbilectseo.com/reviews#review-goodfirms)
-- [REVIEWS.io](https://orbilectseo.com/reviews#review-platforms)
-- [TrustRadius](https://orbilectseo.com/reviews#review-trustradius)
-- [BBB](https://orbilectseo.com/reviews#review-platforms)
-- [SoftwareWorld](https://orbilectseo.com/reviews#review-platforms)
+Explore our profiles, read independent feedback, and share your experience. Ratings are platform-specific snapshots; visit the source for the latest score and review count.
 
 ## Frequentlyasked questions
 
