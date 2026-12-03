@@ -1,3 +1,4 @@
+import { boundedFetch } from "@/lib/runtime/bounded-io";
 import { createHash, timingSafeEqual } from "node:crypto";
 
 const common = {
@@ -33,7 +34,7 @@ export async function GET(request: Request) {
   const headers = new Headers({ apikey: key });
   if (!key.startsWith("sb_secret_")) headers.set("Authorization", "Bearer " + key);
   try {
-    const result = await fetch(url, { headers, cache: "no-store", signal: AbortSignal.timeout(5000) });
+    const result = await boundedFetch(url, { headers, cache: "no-store", signal: AbortSignal.timeout(5000) });
     if (!result.ok) throw Error("Storage unavailable");
     const rows: RecordRow[] = await result.json();
     const body = rows.map(row => "<tr><th>Vis" + safe(String(row.number).padStart(2, "0")) + "</th><td>" +

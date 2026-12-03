@@ -1,8 +1,9 @@
+import { boundedFetch } from "@/lib/runtime/bounded-io";
 const currencies = ["CAD", "AUD", "QAR", "GBP", "PKR"];
 
 export async function GET() {
   try {
-    const response = await fetch("https://open.er-api.com/v6/latest/USD", {
+    const response = await boundedFetch("https://open.er-api.com/v6/latest/USD", {
       next: { revalidate: 86400 },
       signal: AbortSignal.timeout(6000),
     });

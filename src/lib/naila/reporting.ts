@@ -1,3 +1,4 @@
+import { boundedFetch } from "@/lib/runtime/bounded-io";
 import { createHash } from "node:crypto";
 
 export const hashChatId = (id: string) => createHash("sha256").update(id.toLowerCase()).digest("hex");
@@ -11,12 +12,12 @@ function database() {
   return { endpoint, headers };
 }
 
-export async function reportDb(path: string, method: string, body?: object) {
+export async function reportDb(path: string, method: string, body?: object, background = false) {
   const {endpoint, headers} = database();
-  const response = await fetch(new URL("/rest/v1/" + path, endpoint), {
+  const response = await boundedFetch(new URL("/rest/v1/" + path, endpoint), {
     method, headers, body: body ? JSON.stringify(body) : undefined,
     signal: AbortSignal.timeout(5000), cache: "no-store",
-  });
+  }, { background });
   if (!response.ok) throw Error("Weekly reporting storage request failed.");
   return response;
 }
@@ -24,7 +25,7 @@ export async function reportDb(path: string, method: string, body?: object) {
 export async function countChat(id: string) {
   if (process.env.NAILA_WEEKLY_REPORTS_ENABLED !== "1") return;
   try {
-    await reportDb("rpc/naila_count_chat", "POST", { chat_id: id });
+    await reportDb("rpc/naila_count_chat", "POST", { chat_id: id }, true);
   } catch { console.error("Naila chat count could not be recorded."); }
 }
 

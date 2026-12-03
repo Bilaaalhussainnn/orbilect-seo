@@ -1,3 +1,4 @@
+import { readLimitedJson, IoLimitError } from "@/lib/runtime/bounded-io";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js";
 import { z } from "zod";
@@ -14,6 +15,10 @@ const headers = { "Cache-Control": "no-store", "Access-Control-Allow-Origin": si
 const textResult = (text: string) => ({ content: [{ type: "text" as const, text }] });
 export async function POST(request: Request) {
   if (!permitted(request)) return Response.json({ error: "Origin is not allowed." }, { status: 403, headers });
+  let body: unknown;
+  try { body = await readLimitedJson(request); }
+  catch (error) { return Response.json({ error: "Invalid, oversized or slow request." }, { status: error instanceof IoLimitError ? error.status : 400, headers }); }
+  const bufferedRequest = new Request(request.url, { method: "POST", headers: request.headers, body: JSON.stringify(body) });
   const transport = new WebStandardStreamableHTTPServerTransport({ sessionIdGenerator: undefined, enableJsonResponse: true, maxRequestBodySize: 16384 });
   const server = new McpServer(mcpIdentity);
   const [search, read, contact] = publicToolDefinitions;
@@ -29,7 +34,7 @@ export async function POST(request: Request) {
   server.server.registerCapabilities(mcpCapabilities);
   try {
     await server.connect(transport);
-    const response = await transport.handleRequest(request);
+    const response = await transport.handleRequest(bufferedRequest);
     for (const [key,value] of Object.entries(headers)) response.headers.set(key,value);
     return response;
   } finally { await server.close(); }

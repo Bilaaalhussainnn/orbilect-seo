@@ -1,3 +1,4 @@
+import { boundedFetch } from "@/lib/runtime/bounded-io";
 import { closeAfter, type CloseReason } from "./conversation";
 
 type Event = {
@@ -21,7 +22,7 @@ export async function recordChatEvent(event: Event) {
   if (!key.startsWith("sb_secret_")) headers.set("Authorization", "Bearer " + key);
   const now = new Date();
   try {
-    const response = await fetch(new URL("/rest/v1/rpc/naila_record_chat_event", endpoint), {
+    const response = await boundedFetch(new URL("/rest/v1/rpc/naila_record_chat_event", endpoint), {
       method: "POST",
       headers,
       cache: "no-store",
@@ -33,7 +34,7 @@ export async function recordChatEvent(event: Event) {
         p_human_id: event.humanId ?? null, p_human_owner: event.humanOwner ?? null,
         p_expires_at: new Date(now.getTime() + closeAfter).toISOString(),
       }),
-    });
+    }, { background: true });
     if (!response.ok) console.error("Naila transcript archive failed", response.status);
   } catch {
     console.error("Naila transcript archive request failed");

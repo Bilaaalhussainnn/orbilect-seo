@@ -1,3 +1,4 @@
+import { boundedFetch } from "@/lib/runtime/bounded-io";
 import { leadNotificationCard } from "../naila/mail-render";
 import { transcriptBrandAttachment } from "../naila/transcript-avatar";
 import { leadSources, proposalServices, type LeadSource } from "./sources";
@@ -112,7 +113,7 @@ async function database(query: URLSearchParams, init: RequestInit = {}) {
   if (!key.startsWith("sb_secret_")) headers.set("Authorization", "Bearer " + key);
   headers.set("Content-Type", "application/json");
 
-  const response = await fetch(url, { ...init, headers, cache: "no-store", signal: init.signal ? AbortSignal.any([init.signal, AbortSignal.timeout(4000)]) : AbortSignal.timeout(4000) });
+  const response = await boundedFetch(url, { ...init, headers, cache: "no-store", signal: init.signal ? AbortSignal.any([init.signal, AbortSignal.timeout(4000)]) : AbortSignal.timeout(4000) });
   if (!response.ok) throw new Error("Lead database returned HTTP " + response.status);
   return response;
 }
@@ -177,7 +178,7 @@ async function sendNotification(lead: StoredLead) {
   });
 
   const deadline = AbortSignal.timeout(8000);
-  const send = (payload: string) => fetch("https://api.resend.com/emails", {
+  const send = (payload: string) => boundedFetch("https://api.resend.com/emails", {
     method: "POST",
     headers: {
       Authorization: "Bearer " + key,

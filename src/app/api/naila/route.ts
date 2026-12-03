@@ -1,3 +1,4 @@
+import { readLimitedJson, IoLimitError } from "@/lib/runtime/bounded-io";
 import { advanceContact, openContactDraft, sealContactDraft } from "@/lib/naila/lead-capture";
 import { notifyLead, parseLead, saveLead } from "@/lib/leads/server";
 import { recordChatEvent } from "@/lib/naila/chat-archive";
@@ -46,27 +47,6 @@ function respond(request: NextRequest, state: Session, payload: object, status =
   return Response.json(payload, { status, headers });
 }
 
-async function readBody(request: NextRequest, limit = 8192) {
-  const stream = request.body?.getReader();
-  if (!stream) throw Error("Missing body.");
-  const decoder = new TextDecoder();
-  let size = 0;
-  let text = "";
-  try {
-    for (;;) {
-      const {value, done} = await stream.read();
-      if (done) return JSON.parse(text + decoder.decode());
-      size += value.byteLength;
-      if (size > limit) {
-        await stream.cancel();
-        throw Error("Message too large.");
-      }
-      text += decoder.decode(value, { stream: true });
-    }
-  } finally {
-    stream.releaseLock();
-  }
-}
 
 function emailList(value: unknown) {
   if (typeof value !== "string") return [];
@@ -87,7 +67,7 @@ export async function POST(request: NextRequest) {
 
   try {
     const handoff = humanChatAvailable() && request.headers.get("x-naila-handoff") === "1";
-    const input = await readBody(request, handoff ? 524_288 : 196_608);
+    const input = await readLimitedJson(request, handoff ? 524_288 : 196_608);
     if (handoff && input?.action !== "human-start") return respond(request, state, { error: "Invalid handoff." }, 400);
     if (typeof input?.action === "string" && input.action.startsWith("human-")) {
       if (!humanChatAvailable()) return respond(request, state, { error: "Live support is currently unavailable." }, 503);
@@ -222,7 +202,7 @@ export async function POST(request: NextRequest) {
         eventId: "closing", kind: "close", replyText: closingMessage, reason: "declined" });
     });
     return respond(request, state, reply);
-  } catch {
-    return respond(request, state, { error: "Please check your request and try again." }, 400);
+  } catch (error) {
+    return respond(request, state, { error: "Please check your request and try again." }, error instanceof IoLimitError ? error.status : 400);
   }
 }
