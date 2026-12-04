@@ -179,6 +179,8 @@ SEO roadmap and review notes
 
 [Explore Dedicated Marketing Teams](https://orbilectseo.com/staffing)
 
+[Staffing Terms](https://orbilectseo.com/terms-and-conditions#staffing-and-delivery) · [Staffing Privacy](https://orbilectseo.com/privacy-policy#offshore-staffing-privacy)
+
 The return on your investment
 
 ## Invest in growth you can measure
@@ -273,7 +275,7 @@ For eligible standard fixed-price projects, email [refunds@orbilectseo.com](mail
 
 **Can I cancel recurring services or staffing?**
 
-Give at least one month’s written notice. For staffing, we refund unused prepaid months after the effective end date without a separate early-exit penalty. Send refund requests to [refunds@orbilectseo.com](mailto:refunds@orbilectseo.com).
+Non-staffing recurring services follow their signed notice terms. Staffing requires at least 30 calendar days’ written notice and its own closing settlement: earned base plus one applicable capped adjustment, approved extras and taxes, less credits and verified payments. Quarterly arrears commonly produces a closing invoice. Staffing Terms explain the two-month ordinary and alternative three-month default adjustments and preserve mandatory rights.
 
 **Are promotional purchases refundable?**
 

@@ -333,3 +333,9 @@
   border-color: #004aad;
   color: #fff;
 }
+
+.policyNotice{font-size:1rem;line-height:1.65;overflow-wrap:anywhere}
+.policyNotice a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.acknowledgement{display:flex!important;align-items:flex-start;gap:12px;cursor:pointer;min-height:44px}
+.acknowledgement input[type="checkbox"]{flex:0 0 20px;width:20px;min-height:20px;height:20px;margin-top:4px;accent-color:#004aad}
+.acknowledgement span{min-width:0}

@@ -10,7 +10,7 @@ See what information we collect, why we use it, and the choices you have.
 
 Information you share when you enquire or work with us.
 
-Updated 28 November 2026
+Draft for review · proposed update 4 December 2026
 
 ## Orbilect OS employee data
 
@@ -66,7 +66,7 @@ Orbilect SEO helps businesses attract qualified traffic and turn more visits int
 
 Our New York business address is 450 Park Avenue, Suite 2800, New York, NY 10022, United States.
 
-Orbilect SEO is a brand of Orbilect Labs, whose other brands include Orbilect CX, Orbilect Reviews and Orbilect Create. This notice covers personal information handled through orbilectseo.com and related client communications. Your proposal or invoice identifies the contracting entity. The signed NDA and service agreement set out the confidentiality and service terms.
+Orbilect SEO is a brand of ORBILECT LABS (PRIVATE) LIMITED. Other brands include Orbilect CX, Orbilect Reviews and Orbilect Create. This notice covers personal information handled through orbilectseo.com and related communications; it does not permit automatic sharing across brands. The staffing sections identify our delivery location and information-handling responsibilities.
 
 For privacy questions or requests about your information, email [info@orbilectseo.com](mailto:info@orbilectseo.com). Our public contact details are also available on the Contact page.
 
@@ -96,45 +96,89 @@ Where we handle information on your instructions for client work, the applicable
 
 For staffing or careers enquiries, we may review your contact details, résumé, work samples, role availability, and related communications you provide. We use these to assess fit and communicate about the role. Use the specified application channel and leave out sensitive information unless requested through an appropriate secure process.
 
-## Billing and payment data
+## Billing information
 
 When you request a quote, we use your contact and business details to respond and prepare the scope. We keep relevant invoice, transaction reference, amount, currency, payment date, receipt, dispute and refund records for billing, reconciliation and legal obligations.
 
-Standard fixed-price projects usually require a 40% advance before work begins. It reserves specialist time and is non-refundable except where applicable law requires a refund, a billing error needs correction, or the parties agree otherwise in writing.
-
-The remaining balance, usually 60%, is due when we deliver the final draft for review and before we hand over the project credentials or agreed ownership access. Existing client-owned accounts remain under the client’s control.
-
-The next recurring invoice is due 30 calendar days after the initial payment. Later invoices follow the same 30-day schedule, regardless of the number of days in the month.
-
-We accept bank transfers, wire transfers, PayPal, Visa, Mastercard, and American Express through the options shown on your invoice. If a US payment route is unavailable, we can provide authorized Canadian payment details.
-
 If you authorize direct debit, the payment provider handles your authorization and payment details. Our records can include the provider reference, billing schedule and authorization status. Our staff never ask for your full credit or debit card number, PIN or security code. We may confirm the last four digits of the card to match a payment or refund. Enter full card details only on the authorized processor’s payment page.
-
-Undisputed late invoices may lead to a pause or termination under the agreement. A late fee from day 32 applies only where the signed agreement specifies it and law permits it.
-
-Promotional offers are payable in full and non-refundable, subject to applicable law and correction of billing errors.
-
-Current offers include website design or redesign starting at $600 and the limited-time Starter offer starting at $500, saving $150 on the regular $650 Starter price. The written offer confirms eligibility and which invoice or term the promotional price covers. Future offers may change or end.
-
-For eligible standard fixed-price projects, email [refunds@orbilectseo.com](mailto:refunds@orbilectseo.com) within 14 calendar days after we hand over the project credentials. We review the work against the agreed scope and may refund up to the amount paid above the advance, usually the 60% balance. Legal rights and any written exceptions still apply.
-
-We initiate approved refunds within 14 calendar days of written approval, or sooner where required by law. Your bank or payment provider may take additional days to show the credit.
 
 We use the information you submit about a refund or chargeback to investigate, document the outcome and respond to the payment provider if needed. Keep your receipts and redact any unrelated financial and personal details when you send them. The Terms cover timelines, staffing cancellations, project support and third-party costs in full.
 
+Commercial payment, cancellation and refund obligations are set out in the Terms. This Privacy Policy explains the handling of the associated information.
+
 [Read the full payment terms](https://orbilectseo.com/terms-and-conditions#fees).
 
-## Staffing and safeguards
+## Staffing information and our responsibilities
 
-We use business contact details, job requirements, candidate assessment results and interview feedback to arrange offshore staffing, supervise delivery and coordinate handoff. Clients receive relevant shortlisted profiles and can interview and select their assigned specialist. We provide a client-shareable copy of the appointment letter with unnecessary personal data removed.
+ORBILECT LABS (PRIVATE) LIMITED, operating as Orbilect SEO, handles staffing enquiries and delivery. The primary delivery centre is Karachi, Pakistan, at Ground Floor, No. 37, Block 39, Defence Garden, DHA Phase 1. Business contact locations do not establish where an individual works or where data is processed.
 
-For staffing, the written agreement sets an annual rate billed monthly. Early exit generally requires one month’s written notice. We use the effective end date and payment records to calculate unused prepaid staffing months and return amounts due under the agreement.
+For our own enquiries, recruitment, workforce administration, billing, security and legal records, we determine the relevant business purposes and are responsible for that handling. Where we process client-controlled information to deliver the client’s work, we act on documented instructions under the agreed processing terms, except where applicable law requires otherwise. The same organization may have different responsibilities for different records.
 
-Assigned staff use approved workstations at a disclosed Orbilect office. Personal phones, smartwatches, other personal electronics, pens and paper are prohibited on the production floor. These controls reduce risk and form part of our data-handling safeguards.
+A client remains responsible for its lawful business purpose and instructions. This does not remove Orbilect’s accountability for entrusted data, its authorized personnel and delivery providers, or its cooperation in investigating and remedying failures attributable to it. No arrangement promises that a breach is impossible.
 
-Grant named agents only the work permissions they need. For example, a social media specialist can receive permissions to post and reply to comments while you retain control of billing and administrator settings. Use a secure invitation or access-sharing method. We remove access no longer needed and handle return or deletion under the applicable agreement and law.
+[Read the staffing service terms](https://orbilectseo.com/terms-and-conditions#staffing-and-delivery)
 
-Where we process data on behalf of a client, we follow documented instructions and the applicable data-processing terms. Before granting offshore access, the parties identify locations and any safeguards required for international transfers.
+## Staffing data sources and purposes
+
+Enquiries and client contacts: we use the contact/business details, role brief, skills, schedule, scope, approvals and correspondence you or an authorized contact supply to respond, quote, arrange trials/recruitment and administer delivery. The website form requires the fields marked as required to route and respond to that request; an enquiry is not a paid contract.
+
+Recruitment and selection: relevant candidate contact details, CV/work history, supplied samples, availability, role-specific assessments, interview notes and client feedback support screening and appointment decisions. We share relevant shortlisted profiles and appointment information with the hiring client, removing unnecessary private details. Further checks or sensitive documents require a defined need, an appropriate secure channel and any required notice or lawful permission; do not send them through the public enquiry form.
+
+Workforce administration and delivery: assignment, schedule, training, work allocation, approvals, quality, access and incident records support authorized supervision, service coordination, security and compliance. Any assignment-specific employee/HR records or monitoring must have an appropriate workforce notice and be limited to the purpose and people authorized for it. Client-system data is limited to the assigned work and approved fields.
+
+Billing and settlement: relevant contracts, accepted schedules, invoice references, service periods, payment confirmations, credits and reconciliation/refund correspondence support administration and applicable accounting, legal or dispute obligations. Use the authorized payment route; do not submit full card details or account secrets to staff.
+
+For a staffing webform acknowledgement, the enquiry record can include the exact acknowledgement statement, the Terms and Privacy version identifiers presented, and its database-created timestamp. This evidences the enquiry notice only, not blanket processing consent or a signed annual contract. The published notice is not an instruction to enable optional analytics or marketing.
+
+Purposes, necessary fields and any required lawful basis must be assessed for the actual processing and applicable jurisdiction. New sensitive information, recording, monitoring or automated decisions require a specific assessment and any necessary notice/authorization before use. We do not treat a staffing enquiry as permission to reuse a candidate’s profile for unrelated marketing.
+
+[Read the staffing service terms](https://orbilectseo.com/terms-and-conditions#staffing-and-delivery) · [Explore staffing](https://orbilectseo.com/staffing)
+
+## Staffing recipients and international processing
+
+Authorized recruitment, delivery management, Workforce Management, QA, Compliance, HR, Finance, IT/security personnel and approved professional advisers may receive the minimum information needed for their responsibilities. Hiring clients receive relevant shortlisted information; assigned staff receive only client data needed for authorized work. Do not share it with unrelated clients, brands or recipients simply because they belong to the wider group.
+
+Authorized provider categories may include hosting, approved record storage, recruitment communications, email, project/collaboration tools, payment processing and appropriately approved staffing support providers. Access to client-controlled data requires the agreed specific written provider authorization or general-authorization process with advance notice and a meaningful opportunity to object. Relevant confidentiality/data duties must be passed on.
+
+Staffing delivery includes access and processing in Karachi, Pakistan. Document actual offices, hosting/support locations, authorized recipients and onward access before affected processing; additional countries must be disclosed for the assignment rather than inferred from a global contact address. Contact [info@orbilectseo.com](mailto:info@orbilectseo.com) for information about the locations, recipients and applicable safeguards relevant to your records.
+
+Where applicable transfer rules require a transfer arrangement, assessment or other safeguard, complete it before access and explain how to obtain information or a copy where available. We do not claim that an NDA alone authorizes every international transfer, that Pakistan has a particular adequacy status, or that every engagement uses the same transfer mechanism. Additional processing/transfer or healthcare terms may be required.
+
+[Read the staffing service terms](https://orbilectseo.com/terms-and-conditions#staffing-and-delivery) · [Explore staffing](https://orbilectseo.com/staffing)
+
+## Staffing safeguards and incident handling
+
+The staffing agreement requires named identities, least-privilege access, MFA where available, approved workstations and access-sharing methods, appropriate secure transfer, client separation, relevant encryption and security-readiness training. Confirm assignment-specific controls and permissions before access. Production-floor device/paper restrictions and any controlled exceptions are contractual standards; they are not a guarantee that incidents cannot occur.
+
+Access and quality/security review must be necessary, proportionate, disclosed through applicable notices and limited to authorized reviewers. No blanket surveillance permission follows from this Privacy Policy. Revoke unneeded access promptly and rotate/revoke compromised credentials; use agreed project channels instead of public forms or ordinary chat for confidential material.
+
+The Staffing NDA requires notification to the client’s incident contact without undue delay and, contractually, no later than 24 hours after awareness of a suspected material compromise involving client information or access. Provide known facts, containment steps and a responsible contact, then update without waiting for a complete investigation. A shorter mandatory deadline prevails.
+
+That client-contract notice is distinct from legally required notifications to regulators or affected individuals. Coordinate those notifications with the legally responsible party unless law requires otherwise, preserve evidence and cooperate in containment, investigation and remediation. Report a suspected staffing-data incident through the agreed incident contact or [info@orbilectseo.com](mailto:info@orbilectseo.com) for urgent routing.
+
+[Read the staffing service terms](https://orbilectseo.com/terms-and-conditions#staffing-and-delivery) · [Explore staffing](https://orbilectseo.com/staffing)
+
+## Staffing retention return and rights
+
+Retain staffing information only while justified by the enquiry/recruitment or active assignment purpose, candidate/worker administration, documented client instructions, applicable accounting/legal requirements, disputes or security needs. Candidate suitability, an open role, the employment/assignment relationship and necessary evidence determine which records remain needed. Retention depends on the record and purpose; you can ask us which period or criteria apply to your information.
+
+For client confidential material, the NDA requires stopping unauthorized use, prompt access revocation and return or secure deletion within 30 calendar days of request or exit, subject to lawful retention. Restricted legal/dispute records remain for their justified purpose. Backups are placed beyond ordinary use until their documented deletion cycle, subject to earlier mandatory deletion. Explain the period or permitted exception and certify completion on reasonable request. Retention is not permission for unrelated operational reuse.
+
+You may ask [info@orbilectseo.com](mailto:info@orbilectseo.com) about access, correction, deletion, restriction, portability, objections, consent withdrawal where relied on, and complaints, as applicable under the law governing the processing. We may verify identity and authority through a proportionate process; do not send identity documents until an appropriate method is agreed. Applicable limitations and complaint routes must be explained where relevant.
+
+When we hold information on a client’s instructions, we route requests to the responsible client and assist under the applicable agreement rather than independently exporting its records or making unauthorized decisions. You can also contact the client directly. The relevant supervisory-authority or appeal route depends on the applicable jurisdiction; this notice does not choose a governing law or waive rights.
+
+[Read the staffing service terms](https://orbilectseo.com/terms-and-conditions#staffing-and-delivery) · [Explore staffing](https://orbilectseo.com/staffing)
+
+## Staffing AI approved use only
+
+An AI provider or automation integration must be reviewed for the approved purpose, data fields, retention/training settings, processing locations, permissions, usage budgets, onward access and human escalation before use. Human review remains required for material outputs and actions under the agreed workflow.
+
+Do not submit protected client or candidate information to public or unapproved AI tools, permit unauthorized model training or retention, or copy another client’s data into an AI workspace. Tool approval does not approve every setting, plug-in or integration. A change to the provider, purpose, data or automated action may require renewed review and authorization.
+
+This staffing disclosure does not change the separate Naila chat explanation below: the current website uses its published knowledge/rules workflow. It does not imply confidential client information can be freely entered into a public chatbot or that all recruitment/delivery decisions are automated.
+
+[Read the staffing service terms](https://orbilectseo.com/terms-and-conditions#staffing-and-delivery) · [Explore staffing](https://orbilectseo.com/staffing)
 
 ## Reviews and communications
 
@@ -162,7 +206,7 @@ We use enquiry details to respond, assess your needs, and prepare an audit or pr
 
 We may also use information to maintain site security, prevent misuse, troubleshoot errors, keep business records, and comply with obligations that apply to us. We use newsletter information for the subscription you requested.
 
-Where applicable law requires a legal basis, processing may be necessary to take steps at your request or perform an agreement, meet a legal obligation, pursue legitimate business interests such as security and responding to enquiries, or act on consent. You can withdraw consent for future processing where we rely on it.
+Where an applicable law requires a specific legal basis, identify that basis for the actual purpose and information involved. Consent, where relied on, can be withdrawn for future processing. A website enquiry or acknowledgement is not blanket consent to unrelated processing, monitoring, marketing or AI use.
 
 ## Who receives your data
 
@@ -172,7 +216,7 @@ We may disclose information when required by law, to protect rights or security,
 
 ## Platforms and providers
 
-We use Vercel hosting features where deployed there, Supabase for configured enquiry or reporting storage, and Resend for configured notifications or transcript delivery. If you contact us through WhatsApp or another social service, the platform also processes the information under its terms and privacy notices. Our project may require separate access to analytics, advertising, email, payment or design software listed or agreed in the project documents.
+Hostinger provides this website’s hosting. The site supports Supabase for configured enquiry/reporting storage and Resend for configured notifications/transcripts. A named integration does not establish that every feature is active. Staffing delivery tools, payment routes and any provider access must be separately identified and approved for the assignment; contact us for information relevant to your records.
 
 We may use approved advertising and marketing providers for campaigns. If new tools or processing purposes are introduced, we will review the information, permissions and choices that apply, and update this policy or the relevant collection notice when required. The presence of a service name or integration on the site does not tell you that its tags or features are active on your device.
 
@@ -206,7 +250,7 @@ When information is no longer needed, we delete or de-identify it as appropriate
 
 We take steps designed to limit access to information and protect it in our systems. Please use the access-sharing method agreed with your project team for credentials and confidential materials.
 
-Offshore specialists work from Pakistan and Qatar. Pakistan is our primary delivery base, which helps keep staffing costs competitive.
+Staffing specialists work from Karachi, Pakistan only. The signed scope identifies coverage, authorized access and any provider processing locations.
 
 Our team or providers may handle information in countries other than your own. Where transfer rules apply, we use the safeguards those rules require. You can contact us about how those safeguards apply to your information.
 

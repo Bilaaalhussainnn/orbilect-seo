@@ -10,7 +10,7 @@ See how we agree scope, deliver work, and handle support, revisions, and refunds
 
 The deliverables, milestones, and fees we agree with you.
 
-Updated 28 November 2026
+Draft for review · proposed update 4 December 2026
 
 ## Orbilect OS acceptable use
 
@@ -80,7 +80,7 @@ Published promotions may have different scopes, billing arrangements, and eligib
 
 Orbilect SEO helps businesses attract qualified traffic and turn more visits into enquiries and sales through organic SEO, PPC and paid social, email marketing, conversion optimization, and landing page and website design and redesign. Orbilect SEO is a product of Orbilect Labs.
 
-Orbilect SEO is a brand of Orbilect Labs. Its other brands include Orbilect CX, Orbilect Reviews and Orbilect Create. Our New York business address is 450 Park Avenue, Suite 2800, New York, NY 10022, United States.
+Orbilect SEO is a brand of ORBILECT LABS (PRIVATE) LIMITED, the staffing contracting entity. Its delivery address is Ground Floor, No. 37, Block 39, Defence Garden, DHA Phase 1, Karachi, Sindh, Pakistan. Other brands include Orbilect CX, Orbilect Reviews and Orbilect Create. The New York address below is a business contact address, not the staffing delivery location.
 
 Both parties sign a mutual NDA before project work starts. All service terms are documented in our signed service agreement and any incorporated statement of work, accepted proposal or written addendum. The NDA covers confidentiality and permitted use. Your signed documents identify the contracting entity and the project-specific obligations.
 
@@ -108,23 +108,121 @@ A free audit is a preliminary review based on the public site and information yo
 
 Website copy, chatbot replies and indicative pricing are general information. If you receive an estimate or automated response, ask the project team to confirm the scope, terms and policy commitments before making a decision.
 
-## Offshore staffing
+## Staffing contract and appointment
 
-Offshore specialists work from Pakistan and Qatar. Pakistan is our primary delivery base, which helps keep staffing costs competitive.
+ORBILECT LABS (PRIVATE) LIMITED, operating as Orbilect SEO, is the staffing contracting entity identified in the Staffing NDA. Its delivery address is Ground Floor, No. 37, Block 39, Defence Garden, DHA Phase 1, Karachi, Sindh, Pakistan. Orbilect SEO is a brand, not a separate legal entity. The signed documents must identify the actual contracting and employing parties and authorized contacts.
 
-Staffing engagements use an agreed annual rate and a 12-month staffing arrangement with monthly invoicing. The agreement identifies the employer or contracting party, supervised office, schedule, deliverables, reporting, fees, and replacement and handoff responsibilities.
+Paid staffing engagements run for 12 calendar months from the service commencement date recorded in signed Schedule A. The accepted schedules specify roles, capacity, coverage, fees, dates, support, approved systems and processing locations. There is no automatic renewal without separate written acceptance; replacing a person or adding a seat does not silently restart the original term.
 
-You can end the engagement early with at least one month’s written notice. Fees remain due for staffing delivered through the effective end date. We refund unused prepaid months after that date without a separate early-exit penalty. For example, if you prepaid 12 months and the engagement ends after month three with proper notice, we refund the nine unused months. If you pay monthly, future unused months are not billed.
+Orbilect sources, screens, interviews, practically assesses and shortlists candidates against the accepted brief. The client conducts the final interview and approves the dedicated appointment. Relevant candidate information is shared with unnecessary personal details removed. Availability and start dates are confirmed through recruitment and written agreement, not assumed from a website enquiry.
 
-The exit process helps us transition the specialist and prepare your handoff. Direct refund requests and supporting receipts to [refunds@orbilectseo.com](mailto:refunds@orbilectseo.com). We confirm the unused period and amounts in writing.
+Notify intended scaling as early as practicable, including tentative forecasts. Additional staff, recruitment, support, rates and start dates require advance coordination and written agreement. A forecast is not a cancellation instruction; formal reductions follow the notice process below.
 
-## Supervision and transparency
+These staffing provisions explain the proposed standard arrangement and apply to an engagement only as incorporated into its accepted documents. Reading this website, making an enquiry or acknowledging a form does not sign the NDA, start an annual term, authorize recruitment charges or change an existing contract.
 
-We tell you which Orbilect office your specialist works from and who supervises the operation. You can interview the shortlisted candidates and make the final selection. We send a client-shareable copy of the appointment letter with personal information redacted as needed.
+[Read how staffing information is handled](https://orbilectseo.com/privacy-policy#offshore-staffing-privacy) · [Explore staffing](https://orbilectseo.com/staffing)
 
-Your designated team can communicate directly with the specialist through agreed calls and work channels. You provide authorized, task-limited access for the assignment. Staff use approved workstations. Personal phones, smartwatches, other personal electronics, pens and paper are prohibited on the production floor.
+## One group-wide seven-day trial
 
-The signed NDA, staffing agreement and any applicable data-processing addenda cover confidentiality, escalation, cross-border data access and the return or deletion of data. We coordinate access removal and handoff at the end of the assignment.
+One approved trial in total is available per client group across all Orbilect brands, products and services. The group includes controlling, controlled and commonly controlled businesses and their brands, products, divisions and trading names. Another contact, division, domain, brand or product does not create fresh eligibility.
+
+The signed trial order fixes seven consecutive calendar days, up to 40 scheduled service hours for one specialist, the approved work queue, safe access and review criteria. The trial uses existing available Orbilect workforce, not a newly recruited dedicated employee. One specialist does not provide unlimited work or continuous 24/7 cover.
+
+No staffing service fee applies to an approved eligible trial. Separately disclosed external costs require advance approval; a trial does not authorize hidden setup, tool or usage charges. A complete website, ecommerce store or AI build is outside the trial scope.
+
+There is no automatic conversion to a paid contract. Dedicated recruitment and the annual appointment require separately accepted terms and the client’s final interview. An unpaid trial alone creates no annual staffing liability.
+
+[Read how staffing information is handled](https://orbilectseo.com/privacy-policy#offshore-staffing-privacy) · [Explore staffing](https://orbilectseo.com/staffing)
+
+## Staffing fees quarterly in arrears
+
+Published staffing prices, hourly budgets and monthly-equivalent figures are planning estimates until a tailored quotation and completed commercial schedule are accepted. Define scope, capacity, coverage, currency, included fixed seat/support fees and dates together.
+
+Standard recurring staffing payments are QUARTERLY IN ARREARS: four payments, each covering three completed service months, on four explicitly agreed due dates in Schedule A. For a constant seat with monthly-equivalent fixed base M, each full service quarter is 3 × M. A monthly-equivalent price does not mean monthly billing, an advance recurring invoice or annual prepayment.
+
+The quotation must expressly address recruitment, setup, checks, software/licences, advertising spend, AI/API and telephony usage, taxes, overtime and additional coverage. Obtain written approval or an agreed usage cap before incurring variable costs. A separately accepted one-time recruitment/setup invoice has its own stated due date and cancellation treatment; do not charge included work twice.
+
+Pay only the invoicing entity through the authorized bank/wire, PayPal or supported card instructions on its invoice. Cheques and payments to employees’ personal accounts are not accepted. Independently verify changed payment details through an agreed contact. Record verified payments and provide receipts. Applicable taxes and lawful withholding/pass-through items must be itemized or expressly agreed.
+
+[Read how staffing information is handled](https://orbilectseo.com/privacy-policy#offshore-staffing-privacy) · [Explore staffing](https://orbilectseo.com/staffing)
+
+## Cancellation notice and payment cure
+
+Ordinary client-elected cancellation or capacity reduction requires at least 30 calendar days’ written notice to the contractual notice addresses, identifying the affected capacity and requested end date. Confirm the effective end and handoff. Contracted service through that date is earned, using actual partial-period proration.
+
+This ordinary notice is distinct from the TEN-CALENDAR-DAY payment cure period. An undisputed invoice unpaid on its scheduled due date is overdue. Written default notice must identify the invoice, amount, original due date, cure deadline and proposed consequences. Unless a written extension or mandatory rule provides otherwise, the cure deadline expires ten calendar days after the due date; if a legally required notice period ends later, the later date controls.
+
+An extension takes effect only through authorized written acceptance stating the revised due date and its effect on termination and settlement. A request or an informal assurance alone is not an extension. Identify genuine billing disputes and reasons promptly; both parties review evidence in good faith while undisputed fees remain payable. A genuine unresolved dispute is not automatically deliberate nonpayment.
+
+If an undisputed overdue amount remains uncured at the applicable deadline, the accepted default clause provides for termination of the affected staffing service by written confirmation, subject to approved written extensions and mandatory requirements. Any restriction of affected work or access must be proportionate. Client administrator control, data safeguards and lawful handoff continue.
+
+Use the notice emails and business addresses completed in Schedule A and preserve evidence of delivery and receipt. A bounced notice needs another effective route. The staffing NDA distinguishes the payment cure period from the ten-business-day cure for other remediable material breaches; required or urgent protective measures remain subject to the signed agreement and applicable law.
+
+[Read how staffing information is handled](https://orbilectseo.com/privacy-policy#offshore-staffing-privacy) · [Explore staffing](https://orbilectseo.com/staffing)
+
+## Staffing settlement one capped adjustment
+
+For affected capacity, M is the monthly-equivalent fixed base including accepted fixed seat/support fees, excluding tax, setup and variable usage. E is base earned through the effective end, including unpaid service and properly prorated periods. R is the remaining unearned annual fixed-base commitment; for a constant seat, R = max(0, 12 × M − E). Where rates or capacity vary, use the accepted change schedule.
+
+For ordinary client-elected early exit, the single adjustment is B2 = min(2 × M, R). For termination following uncured payment default under the accepted default clause, the alternative is B3 = min(3 × M, R), instead of B2. The ordinary two-month and default three-month adjustments are alternatives, not cumulative. Both are capped by R and remain subject to applicable law and reasonable-compensation requirements.
+
+Final charges F = E + the single applicable adjustment + approved extras/tax − agreed credits. P means verified payments already received. Refund = max(0, P − F); amount due = max(0, F − P). Earned unpaid months/quarters are already in E: do not deduct or bill them again, bill notice days twice, combine B2 and B3, or add the entire remaining annual commitment on top of the capped adjustment.
+
+Quarterly arrears commonly produces a closing invoice rather than an unused-prepayment refund. At nine completed service months, E plus a capped three-month default adjustment B3 equals the twelve-month base, leaving no unused annual base to refund. For M = $1,500, E = $13,500 and B3 = $4,500; with $9,000 already paid, $9,000 remains due. If work continues during the cure period, include actual earned days and adjust R.
+
+An actual prepaid or credit balance is still reconciled under the same formula. A fully prepaid base invoice must not be called unpaid. The month-nine default example does not remove rights arising from billing errors, mistaken payments, provider material breach, unavailable contracted service, mandatory remedies or approved written exceptions. Those cases require fact-specific treatment; do not automatically apply client-default charges.
+
+Before-start cancellation, an unfilled role and any recruitment/setup refund follow the expressly accepted recruitment/setup schedule. No unspecified late fee, interest, legal fee or collection cost is introduced here: recovery requires an express lawful agreement or award. Website updates do not retrospectively impose these adjustments on existing contracts.
+
+[Read how staffing information is handled](https://orbilectseo.com/privacy-policy#offshore-staffing-privacy) · [Explore staffing](https://orbilectseo.com/staffing)
+
+## Staffing refunds and reconciliation
+
+Send evidence and agreement/invoice references to [refunds@orbilectseo.com](mailto:refunds@orbilectseo.com). Finance provides a written reconciliation using earned fees, the single applicable capped adjustment, approved extras/tax, credits and verified payments. Leave passwords, full card details and unrelated personal/financial material out of the request.
+
+Operational targets are acknowledgement within two working days and a decision or substantive update within ten working days after necessary evidence is available. Initiate an approved refund within 14 calendar days of written approval, or sooner if required; provider posting can take longer. Use the original payment method unless law or a documented arrangement requires otherwise.
+
+Payment disputes, termination and refunds do not end confidentiality, data protection, access-removal or lawful return/deletion obligations. Neither party may take over client-owned accounts, delete assets, disclose protected information or retain information as leverage outside a justified lawful retention.
+
+[Read how staffing information is handled](https://orbilectseo.com/privacy-policy#offshore-staffing-privacy) · [Explore staffing](https://orbilectseo.com/staffing)
+
+## Staffing delivery and responsibility
+
+The client supplies lawful briefs, priorities, task permissions and timely approvals. Orbilect manages its employment administration, HR decisions, training and agreed supervision. A named manager owns delivery; Workforce Management coordinates schedules and planned cover, QA reviews role-specific quality, and Compliance checks instructions and safeguards. Funded support, cadence and escalation are set in the SOW.
+
+The signed scope records working hours, time zone, office, working days, holidays, leave treatment and approved backup. Zero avoidable downtime during contracted coverage is an operational target, not an absolute uptime, perfect-output or uninterrupted-service guarantee. One specialist does not supply 24/7 service. Replacements, service levels, credits, overtime, special tools and additional cover depend on written scope and candidate availability.
+
+Client-owned accounts, domains, repositories, CRMs, data, equipment and billing settings remain under client control. New deliverable ownership, pre-existing tool licences and any payment conditions must be specified in the signed SOW; the NDA alone does not assign new intellectual property.
+
+Both parties must maintain respectful, lawful working conditions. Licensed or regulated activities and decisions remain with appropriately authorized professionals. No fabricated reviews, misleading results, plagiarism, unlawful outreach or unapproved account actions are permitted.
+
+## Staffing confidentiality assets and access
+
+The staffing NDA is mutual. Use confidential information only to evaluate, recruit, onboard, supervise, deliver, administer or close the identified staffing engagement or approved trial. Need-to-know personnel, authorized providers and advisers must have relevant confidentiality obligations no less protective. Orbilect remains accountable for its assigned workforce and authorized delivery providers; outsourcing does not transfer away its responsibility.
+
+Protected information includes non-public client and candidate records, business methods, strategies, financial data, source files, credentials, copies and derived material. Lawfully public, already lawfully known, independently developed or lawfully received unrestricted information may qualify for an evidenced exception. Required disclosures must be limited to what is required, with advance notice and protective steps where legally permitted. Do not obstruct lawful reporting or mandatory disclosures.
+
+Use named accounts, least-privilege permissions and MFA where available. Access must use client-authorized invitations or approved credential-management methods. Shared service accounts need a documented technical justification, controlled access, logging and client approval. Do not place credentials in public forms, ordinary email, chat transcripts or shared work documents, or copy client material to personal storage or unapproved AI tools. Rotate/revoke access on exposure, role change or departure.
+
+Contractual production-floor restrictions prohibit personal phones, smartwatches and other personal electronics, pens and paper, with necessary controlled exceptions documented and approved by the responsible manager. The agreement requires appropriate access, endpoint, transfer, relevant encryption, client-separation and security-readiness safeguards; a public statement of required standards is not certification that every proposed tool or control has been deployed.
+
+Before client-data access, document processing, recipients and locations and execute required data-processing, transfer or healthcare agreements. An NDA alone does not replace a DPA, international-transfer arrangement or required HIPAA business associate agreement. Restricted health, payment-card, biometric or identity data requires explicit scope, appropriate controls and an applicable lawful basis.
+
+On request or exit, stop unauthorized use, revoke access promptly and return or securely delete protected material within 30 calendar days, subject to lawful retention; certify completion on reasonable request. Retained records are restricted to their justified purpose. Backups remain beyond ordinary use until their documented deletion cycle, subject to earlier mandatory deletion; disclose the period or exception where permitted.
+
+Under the NDA, ordinary confidentiality/restricted-use duties continue five years after the later of termination or the last protected disclosure; trade secrets remain protected while legally qualifying, and personal data/credentials while held or accessible and as law requires. Approved AI processing requires provider, field, retention/training, location, permission, cost and human-escalation review. No protected information may be freely submitted to public AI services or used for model training without authorization.
+
+[Read how staffing information is handled](https://orbilectseo.com/privacy-policy#offshore-staffing-privacy) · [Explore staffing](https://orbilectseo.com/staffing)
+
+## Staffing documents and existing contracts
+
+Mandatory law and required processing/transfer terms prevail for their regulated subject. The signed Staffing NDA and completed schedules govern confidentiality, access, the annual term and settlement unless a later signed amendment expressly identifies a change. The SOW governs role/output detail and new deliverable rights. FAQs and website summaries explain the arrangement; they do not unilaterally amend accepted terms.
+
+Governing-law and court/venue fields must be completed in Schedule A before signing; no jurisdiction is chosen by this website summary. Existing agreements change only through their valid variation process. Review new quotations and amendments before acceptance; these published terms do not introduce retroactive penalties or remove mandatory rights.
+
+A webform acknowledgement records an enquiry and the version of information presented. It is not a signed NDA, annual staffing acceptance, trial booking, recruitment authorization or blanket consent to personal-data processing. A paid appointment requires separate authorized acceptance of the completed documents.
+
+[Read how staffing information is handled](https://orbilectseo.com/privacy-policy#offshore-staffing-privacy) · [Explore staffing](https://orbilectseo.com/staffing)
 
 ## Websites and campaigns
 
@@ -145,6 +243,8 @@ We rely on the legal permissions and approvals you give us for your brand assets
 - Mastercard
 - American Express
 
+The general project/recurring-service provisions in this section do not replace the staffing-specific quarterly-in-arrears billing, cure, settlement and refund terms above. Existing signed agreements change only through their valid variation process.
+
 Standard fixed-price projects usually require a 40% advance before work begins. It reserves specialist time and is non-refundable except where applicable law requires a refund, a billing error needs correction, or the parties agree otherwise in writing.
 
 The remaining balance, usually 60%, is due when we deliver the final draft for review and before we hand over the project credentials or agreed ownership access. Existing client-owned accounts remain under the client’s control.
@@ -159,6 +259,8 @@ Promotional offers follow their own full-payment terms below. Advertising spend 
 
 ## Recurring billing and late payment
 
+The general project/recurring-service provisions in this section do not replace the staffing-specific quarterly-in-arrears billing, cure, settlement and refund terms above. Existing signed agreements change only through their valid variation process.
+
 The next recurring invoice is due 30 calendar days after the initial payment. Later invoices follow the same 30-day schedule, regardless of the number of days in the month.
 
 Where available, direct debit requires your separate authorization for the amount or calculation method and the scheduled calendar date. We communicate the next due date and any change to it under the authorization and applicable rules.
@@ -167,7 +269,7 @@ Payment is due on day 30. Day 31 is the calendar day after the stated due date a
 
 We may suspend or terminate affected services for unresolved nonpayment, including without additional notice where the signed agreement and applicable law allow. Any legally required notice or opportunity to remedy still applies. You remain responsible for undisputed fees already due.
 
-We may revise published prices for future work and quotes. For recurring services, we provide at least one month’s advance notice of a price change, subject to the signed agreement and applicable law. You may decline the new rate and end the recurring service on the stated notice terms without a separate early-exit penalty. Give at least one month’s written notice before ending recurring service, including staffing. Cancelling a direct debit does not settle charges already due.
+We may revise published prices for future work and quotes. For recurring services, we provide at least one month’s advance notice of a price change, subject to the signed agreement and applicable law. You may decline the new rate and end the recurring service on the stated notice terms without a separate early-exit penalty. For these non-staffing recurring services, give at least one month’s written notice before ending service. Cancelling a direct debit does not settle charges already due.
 
 ## Offers and vouchers
 
@@ -185,11 +287,13 @@ Depending on the issue, we may provide additional revisions, reassign the work, 
 
 ## Refund requests
 
+The general project/recurring-service provisions in this section do not replace the staffing-specific quarterly-in-arrears billing, cure, settlement and refund terms above. Existing signed agreements change only through their valid variation process.
+
 For eligible standard fixed-price projects, email [refunds@orbilectseo.com](mailto:refunds@orbilectseo.com) within 14 calendar days after we hand over the project credentials. We review the work against the agreed scope and may refund up to the amount paid above the advance, usually the 60% balance. Legal rights and any written exceptions still apply.
 
 For a deliverable without credentials, the 14-day review window begins on the documented final handoff. The review period is for checking the delivered product against the agreed scope. Please tell us promptly what falls short so we can address it.
 
-Send all refund requests to [refunds@orbilectseo.com](mailto:refunds@orbilectseo.com) with your name, company, invoice or project reference, payment receipt, affected deliverables and a short explanation. Leave full card and bank access details out of the email. Staffing prepayment refunds follow the staffing terms above. Promotional purchases follow the separate offer terms.
+Send all refund requests to [refunds@orbilectseo.com](mailto:refunds@orbilectseo.com) with your name, company, invoice or project reference, payment receipt, affected deliverables and a short explanation. Leave full card and bank access details out of the email. Staffing settlement, closing invoices and any refunds follow the staffing-specific terms above. Promotional purchases follow the separate offer terms.
 
 We initiate approved refunds within 14 calendar days of written approval, or sooner where required by law. Your bank or payment provider may take additional days to show the credit.
 

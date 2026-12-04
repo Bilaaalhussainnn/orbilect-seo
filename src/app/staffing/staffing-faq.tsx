@@ -28,7 +28,7 @@ const faqs = [
   ],
   [
     "Where will the specialist work?",
-    "Your specialist works from our office using an approved workstation. Personal electronic devices, pens, and paper are prohibited in the work area."
+    "Specialists work in Karachi, Pakistan. The staffing agreement requires approved workstations and production-floor device/paper restrictions, with necessary controlled exceptions documented and approved."
   ],
   [
     "Can we work directly with our specialist?",
@@ -42,6 +42,12 @@ const faqs = [
     "What if the specialist isn’t the right fit or we need to end the engagement?",
     "Tell us what isn’t working so we can review the issue with you. Any replacement, notice, billing, and handover arrangements follow the signed staffing agreement."
   ],
+  ["How are annual staffing fees billed?", "The paid term is 12 calendar months with four payments quarterly in arrears, each for three completed service months on the dates agreed in Schedule A. Published monthly equivalents are estimates, not monthly invoices or annual prepayment."],
+  ["Can each brand or division receive another seven-day trial?", "No. One approved trial per client group applies across all Orbilect brands, products and services. It uses existing available workforce for seven consecutive calendar days, up to 40 scheduled hours for one specialist, and never converts automatically to a paid contract."],
+  ["Is cancellation notice the same as the payment cure period?", "No. Ordinary cancellation needs at least 30 calendar days’ written notice. Undisputed overdue invoices have a separate ten-calendar-day cure period, subject to approved written extensions and mandatory requirements."],
+  ["How is the closing staffing settlement calculated?", "Earned base plus one applicable capped adjustment, approved extras and taxes, less credits and verified payments. Ordinary two-month and default three-month adjustments are alternatives, each capped by the remaining unearned annual fixed-base commitment. Quarterly arrears commonly produces a closing invoice. Existing contracts and mandatory rights remain effective."],
+  ["How do you handle staffing refund requests?", "Email refunds@orbilectseo.com with evidence and agreement/invoice references. Finance provides a written reconciliation. Targets: acknowledgement within two working days, decision or substantive update within ten working days after necessary evidence is available, and initiation of an approved refund within 14 calendar days of written approval or sooner where required."],
+  ["Does zero avoidable downtime guarantee uninterrupted service?", "No. It is an operational target during contracted coverage. Working hours, backup, replacements, escalation and any service credits depend on the signed scope; one specialist does not provide 24/7 coverage."],
   ...staffingSupportFaqs.map(({ question, answer }) => [question, answer]),
 ];
 

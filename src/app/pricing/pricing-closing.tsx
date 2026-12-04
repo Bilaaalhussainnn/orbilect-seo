@@ -14,7 +14,7 @@ const faqs = [
   ["Will I see what I’m paying for on the invoice?", "Yes. Your invoice identifies the agreed services, whether each item is one-time or recurring, and any separate charges that apply."],
   ["Does the free audit commit me to a paid plan?", "You can request the free audit and review the recommendations before deciding whether to request a quote for paid work."],
   ["How do I request a project refund?", projectRefund],
-  ["Can I cancel recurring services or staffing?", "Give at least one month’s written notice. For staffing, we refund unused prepaid months after the effective end date without a separate early-exit penalty. Send refund requests to refunds@orbilectseo.com."],
+  ["Can I cancel recurring services or staffing?", "Non-staffing recurring services follow their signed notice terms. Staffing requires at least 30 calendar days’ written notice and its own closing settlement: earned base plus one applicable capped adjustment, approved extras and taxes, less credits and verified payments. Quarterly arrears commonly produces a closing invoice. Staffing Terms explain the two-month ordinary and alternative three-month default adjustments and preserve mandatory rights."],
   ["Are promotional purchases refundable?", promotionalPayment],
   ["How long does an approved refund take?", refundTiming],
 ] as const;

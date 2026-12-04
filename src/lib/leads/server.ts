@@ -1,9 +1,11 @@
+import { isStaffingService, parseStaffingAcknowledgement, type StaffingAcknowledgement } from "../policies/staffing-enquiry";
 import { boundedFetch } from "@/lib/runtime/bounded-io";
 import { leadNotificationCard } from "../naila/mail-render";
 import { transcriptBrandAttachment } from "../naila/transcript-avatar";
 import { leadSources, proposalServices, type LeadSource } from "./sources";
 
 export type Lead = {
+  policy_acknowledgement?: StaffingAcknowledgement;
   id: string;
   source: LeadSource;
   form_name: string;
@@ -88,6 +90,7 @@ export function parseLead(value: unknown): Lead {
   }
 
   return {
+    ...(isStaffingService(service) && leadSource !== "naila-callback" ? { policy_acknowledgement: parseStaffingAcknowledgement(input) } : {}),
     id: id.toLowerCase(),
     source: leadSource,
     form_name: formName,
@@ -129,7 +132,9 @@ export async function saveLead(lead: Lead) {
 
   const lookup = await database(new URLSearchParams({ id: "eq." + lead.id, limit: "1" }));
   const [existing]: StoredLead[] = await lookup.json();
-  if (!existing || !Object.entries(lead).every(([key, value]) => existing[key as keyof Lead] === value)) {
+  if (!existing || !Object.entries(lead).every(([key, value]) => (key === "policy_acknowledgement" && value && typeof value === "object"
+    ? Object.entries(value).every(([name, field]) => existing.policy_acknowledgement?.[name as keyof StaffingAcknowledgement] === field)
+    : existing[key as keyof Lead] === value))) {
     throw new Error("Submission identifier conflict");
   }
   return { isNew: false, code: existing.inquiry_code, emailStatus: existing.email_status };

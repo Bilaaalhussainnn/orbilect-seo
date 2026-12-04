@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowUpRight, Headset, Workflow } from "lucide-react";
 import { useState, type FormEvent } from "react";
@@ -64,6 +65,7 @@ export function CustomerSupportOffshoring() {
             Proposed hourly budget (USD)
             <input name="hourly" type="number" min="0.01" step="0.01" inputMode="decimal" placeholder="e.g. 15" required />
           </label>}
+          <p>Proposed budgets are estimates until a tailored quote is accepted. <Link href="/terms-and-conditions#staffing-and-delivery">Staffing Terms</Link> · <Link href="/privacy-policy#offshore-staffing-privacy">Staffing Privacy</Link>. This step forwards your budget to the enquiry form; it does not sign a contract.</p>
           <button className={`${cta.cta} ${cta.ctaBlack} ${styles.proposalButton}`} type="submit" data-orbilect-cta="black">
             <span className={cta.ctaIcon} data-orbilect-cta-icon="" data-explicit-arrow="" aria-hidden="true"><ArrowUpRight size={17} /></span>
             {proposal.hourly ? "Continue with my proposal" : "Discuss my AI project"}

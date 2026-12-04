@@ -1,4 +1,5 @@
 export const leadSources = {
+  "staffing-proposal": { name: "Staffing — Role Enquiry", kind: "proposal" },
   "naila-callback": { name: "Naila — In-chat contact request", kind: "proposal" },
   "starter-offer": { name: "Starter Offer — Free SEO Audit", kind: "audit" },
   "contact-proposal": { name: "Contact — Proposal Request", kind: "proposal" },

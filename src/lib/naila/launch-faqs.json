@@ -226,13 +226,13 @@
   },
   {
     "question": "What happens to unused prepaid staffing months if I leave?",
-    "href": "/terms-and-conditions#staffing-and-delivery",
-    "match": "we refund unused prepaid months"
+    "href": "/terms-and-conditions#staffing-settlement",
+    "match": "refund = max(0, p − f)"
   },
   {
     "question": "Can I interview my offshore specialist before choosing them?",
-    "href": "/terms-and-conditions#offshore-staffing-terms",
-    "match": "you can interview the shortlisted candidates"
+    "href": "/terms-and-conditions#staffing-and-delivery",
+    "match": "client conducts the final interview"
   },
   {
     "question": "What does the complimentary 12-month bug support exclude?",
