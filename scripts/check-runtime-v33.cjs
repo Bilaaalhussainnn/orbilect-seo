@@ -13,6 +13,9 @@ const http=require('node:http'),assert=require('node:assert/strict'),{randomUUID
   const post=(path,input)=>fetch(base+path,{method:'POST',headers,body:JSON.stringify(input),signal:AbortSignal.timeout(12000)});
   // Warm production chunks before measuring resource isolation.
   await (await fetch(base+'/contact')).text();
+  const healthA=await fetch(base+'/api/health').then(r=>r.json());
+  const healthB=await fetch(base+'/api/health').then(r=>r.json());
+  assert.notEqual(healthA.requestId,healthB.requestId,'Health executes on each request');
   const stalled=Array.from({length:8},()=>post('/api/naila',{action:'human-status',chatId:randomUUID()}));
   const measurements=[];
   await Promise.all(Array.from({length:48},async(_,i)=>{
@@ -27,7 +30,7 @@ const http=require('node:http'),assert=require('node:assert/strict'),{randomUUID
    return new Promise((resolve,reject)=>{const start=performance.now();const req=http.request(base+path,{method:'POST',headers},res=>{res.resume();res.on('end',()=>{assert.equal(res.statusCode,408,path);assert.ok(performance.now()-start<7000);req.destroy();resolve();});});req.on('error',reject);req.setTimeout(8000,()=>req.destroy(Error('Slow upload did not time out')));req.write('{');});
   }
   await Promise.all(['/api/naila','/api/inquiries','/mcp'].map(slowBody));
-  assert.equal((await fetch(base+'/api/health').then(r=>r.json())).runtimeFix,'bounded-io-v33');
+  assert.equal((await fetch(base+'/api/health').then(r=>r.json())).runtimeFix,'bounded-io-v34');
   const report={publicRequests:measurements.length,concurrency:48,stalledUpstreams:8,maxPublicMs:Math.round(Math.max(...measurements)),checks:'public routes responsive during provider body stalls; chat fallback; unsaved lead rejected; 3 slow-upload deadlines',note:'Local production test, not a Hostinger uptime guarantee.'};
   console.log(JSON.stringify(report));
  }finally{clearTimeout(timeout);server.kill();db.closeAllConnections();await new Promise(r=>db.close(r));}

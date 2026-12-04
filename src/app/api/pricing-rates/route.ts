@@ -1,27 +1,20 @@
-import { boundedFetch } from "@/lib/runtime/bounded-io";
-const currencies = ["CAD", "AUD", "QAR", "GBP", "PKR"];
+import { connection } from "next/server";
+import { getPricingRates } from "@/lib/runtime/pricing-rates";
 
 export async function GET() {
+  await connection();
   try {
-    const response = await boundedFetch("https://open.er-api.com/v6/latest/USD", {
-      next: { revalidate: 86400 },
-      signal: AbortSignal.timeout(6000),
-    });
-    if (!response.ok) throw new Error("Rate request failed");
-
-    const data = await response.json();
-    const timestamp = data.time_last_update_unix;
-    if (data.result !== "success" || data.base_code !== "USD" ||
-        !Number.isFinite(timestamp) || timestamp <= 0 ||
-        currencies.some((code) => !Number.isFinite(data.rates?.[code]) || data.rates[code] <= 0)) {
-      throw new Error("Invalid rate data");
-    }
-
-    return Response.json({
-      date: new Date(timestamp * 1000).toISOString().slice(0, 10),
-      rates: Object.fromEntries(currencies.map((code) => [code, data.rates[code]])),
+    const { data, stale } = await getPricingRates();
+    return Response.json({ ...data, stale }, {
+      headers: {
+        "Cache-Control": stale ? "no-store" : "public, max-age=300",
+        "X-Orbilect-Rates": stale ? "stale" : "fresh",
+      },
     });
   } catch {
-    return Response.json({ error: "Exchange rates unavailable" }, { status: 503 });
+    // The existing client keeps displaying USD; never invent exchange rates.
+    return Response.json({ error: "Exchange rates unavailable" }, {
+      status: 503, headers: { "Cache-Control": "no-store", "Retry-After": "30" },
+    });
   }
 }

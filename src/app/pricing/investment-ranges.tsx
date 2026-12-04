@@ -10,7 +10,7 @@ const currencies = [
 ] as const;
 
 type Currency = typeof currencies[number][0];
-type Rates = { date: string; rates: Record<Exclude<Currency, "USD">, number> };
+type Rates = { date: string; stale?: boolean; rates: Record<Exclude<Currency, "USD">, number> };
 type Group = { name: string; rows: string[][] };
 
 function convertRange(range: string, currency: Currency, rates: Rates | null) {
@@ -84,7 +84,7 @@ export function InvestmentRanges({ groups, globe }: { groups: Group[]; globe: Re
           </div>
           <p className={styles.rateNote} role="status">
             {status || (currency === "USD" ? "Planning ranges in USD." :
-              "Approximate " + currency + " estimates · rate dated " + rates?.date + " (UTC).")}
+              "Approximate " + currency + " estimates · rate dated " + rates?.date + " (UTC)." + (rates?.stale ? " Live rates are unavailable; showing the last available rates." : ""))}
           </p>
           {currency !== "USD" && (
             <a className={styles.attribution} href="https://www.exchangerate-api.com">Rates by ExchangeRate-API</a>

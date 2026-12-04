@@ -51,7 +51,9 @@ export async function boundedFetch(input: string | URL, init: RequestInit = {}, 
   let reader: ReadableStreamDefaultReader<Uint8Array> | undefined;
   let timer: ReturnType<typeof setTimeout> | undefined;
   const signal = init.signal ? AbortSignal.any([init.signal, controller.signal]) : controller.signal;
+  let onAbort: (() => void) | undefined;
   const operation = async () => {
+    signal.throwIfAborted();
     const response = await fetch(input, { ...init, signal });
     if (signal.aborted) { void response.body?.cancel().catch(() => undefined); throw new IoLimitError(504, "Upstream deadline exceeded"); }
     reader = response.body?.getReader();
@@ -76,7 +78,13 @@ export async function boundedFetch(input: string | URL, init: RequestInit = {}, 
     });
   };
   try {
-    return await Promise.race([operation(), new Promise<never>((_, reject) => {
+    // The caller's earlier deadline must win even if a fetch adapter ignores abort.
+    const cancelled = new Promise<never>((_, reject) => {
+      onAbort = () => reject(new IoLimitError(504, "Upstream cancelled or deadline exceeded"));
+      if (signal.aborted) onAbort();
+      else signal.addEventListener("abort", onAbort, { once: true });
+    });
+    return await Promise.race([cancelled, operation(), new Promise<never>((_, reject) => {
       timer = setTimeout(() => {
         controller.abort();
         reject(new IoLimitError(504, "Upstream deadline exceeded"));
@@ -84,6 +92,7 @@ export async function boundedFetch(input: string | URL, init: RequestInit = {}, 
     })]);
   } finally {
     clearTimeout(timer);
+    if (onAbort) signal.removeEventListener("abort", onAbort);
     controller.abort();
     void reader?.cancel().catch(() => undefined);
     const count = (active.get(origin) ?? 1) - 1;
