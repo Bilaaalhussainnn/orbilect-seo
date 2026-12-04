@@ -16,8 +16,8 @@ const homeTitle = "Orbilect SEO | SEO & Digital Marketing Services";
 const homeDescription = "Grow qualified traffic and enquiries with Orbilect SEO. Explore SEO, PPC, content, ecommerce and website design services. Request a free SEO audit.";
 const entries: Record<string, [title: string, description: string]> = {
   "/": [homeTitle, homeDescription],
-  "/privacy-policy": ["Privacy Policy", "How Orbilect SEO handles enquiries, cookies, newsletter subscriptions, and privacy requests."],
-  "/terms-and-conditions": ["Terms and Conditions", "Orbilect SEO service terms, project scope, revisions, refunds, delivery, and SEO estimates."],
+  "/privacy-policy": ["Privacy Policy", "How Orbilect SEO handles enquiry, recruitment, staffing and client information, international processing, cookies, and your privacy rights."],
+  "/terms-and-conditions": ["Terms and Conditions", "Read Orbilect SEO terms for SEO, websites and staffing, including scope, quarterly staffing payments, cancellation, settlement and confidentiality."],
   "/careers": ["Careers", "Get to know the teams at Orbilect SEO, check for current job openings, and learn what we look for in applicants."],
   "/our-team": ["Our team", "Meet Orbilect SEO’s leadership, delivery specialists and support teams, and see how they work together across search, design and development."],
   "/corporate-social-responsibility": ["Corporate Social Responsibility", "Explore the principles that guide Orbilect SEO’s approach to people, accessibility, and responsible operations."],

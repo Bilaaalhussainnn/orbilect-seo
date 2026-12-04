@@ -9,7 +9,7 @@ export async function GET() {
   const requestId = randomUUID();
   return Response.json({
     status: "ok", release: "reliability-v21", availabilityFix: "widgets-removed-v25",
-    runtimeFix: "bounded-io-v34", securityFix: "dependency-pins-v35", policyRelease: policyRelease.version, policyDate: policyRelease.lastUpdated, policyContentVersion: policyRelease.contentVersion, checkedAt: new Date().toISOString(), requestId,
+    searchFix: "crawl-signals-v38", runtimeFix: "bounded-io-v34", securityFix: "dependency-pins-v35", policyRelease: policyRelease.version, policyDate: policyRelease.lastUpdated, policyContentVersion: policyRelease.contentVersion, checkedAt: new Date().toISOString(), requestId,
   }, {
     headers: {
       "Cache-Control": "private, no-store, max-age=0", "CDN-Cache-Control": "no-store",
