@@ -8,7 +8,7 @@ export async function GET() {
   const requestId = randomUUID();
   return Response.json({
     status: "ok", release: "reliability-v21", availabilityFix: "widgets-removed-v25",
-    runtimeFix: "bounded-io-v34", checkedAt: new Date().toISOString(), requestId,
+    runtimeFix: "bounded-io-v34", securityFix: "dependency-pins-v35", checkedAt: new Date().toISOString(), requestId,
   }, {
     headers: {
       "Cache-Control": "private, no-store, max-age=0", "CDN-Cache-Control": "no-store",
