@@ -4,7 +4,7 @@
 
 Staffing and offshoring
 
-Add experienced SEO specialists, marketers, writers, designers, developers, or ecommerce customer support agents. Offshore specialists work from Pakistan and Qatar. Pakistan is our primary delivery base, which helps keep staffing costs competitive.
+Add experienced SEO specialists, marketers, writers, designers, developers, or ecommerce customer support agents. Staffing specialists work from Karachi, Pakistan only. The signed scope identifies coverage, authorized access and any provider processing locations.
 
 [Compare hiring and offshoring](https://orbilectseo.com/#service-intro)
 
@@ -54,7 +54,9 @@ What you receive
 
 SEO roadmap and review notes
 
-[Discuss this role](https://orbilectseo.com/contact?request=SEO%20strategists%20staffing%20enquiry#request-proposal)
+[Discuss this role](https://orbilectseo.com/contact?service=Dedicated%20Offshore%20Staffing&request=SEO%20strategists%20staffing%20enquiry#request-proposal)
+
+[Staffing Terms](https://orbilectseo.com/terms-and-conditions#staffing-and-delivery) · [Staffing Privacy](https://orbilectseo.com/privacy-policy#offshore-staffing-privacy)
 
 Offshore specialist roles
 
@@ -107,7 +109,9 @@ Orbilect SEO runs the hiring process. Your company makes the final selection and
 
   Your specialist works from our office and communicates directly with your team about priorities, approvals, and progress. They use approved workstations and only the accounts and permissions you authorize.
 
-[Send us your role brief](https://orbilectseo.com/contact?request=Offshore%20staffing%20brief#request-proposal)
+[Send us your role brief](https://orbilectseo.com/contact?service=Dedicated%20Offshore%20Staffing&request=Offshore%20staffing%20brief#request-proposal)
+
+[Staffing Terms](https://orbilectseo.com/terms-and-conditions#staffing-and-delivery) · [Staffing Privacy](https://orbilectseo.com/privacy-policy#offshore-staffing-privacy)
 
 US offshoring in 2026
 
@@ -147,6 +151,32 @@ Annualized U.S. median wage of $21.53/hour at 2,080 work hours. Employer taxes, 
 
 [U.S. Bureau of Labor Statistics · May 2025](https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm)
 
+Before you commit
+
+## Clear staffing arrangements
+
+ORBILECT LABS (PRIVATE) LIMITED supplies staffing under the Orbilect SEO brand. Specialists work in Karachi, Pakistan only. Your signed schedules define the actual role, capacity and coverage.
+
+### Annual scope, quarterly arrears
+
+Paid engagements run for 12 calendar months. Four payments cover three completed service months each on agreed dates. Monthly-equivalent prices are estimates, not monthly billing or annual prepayment.
+
+### One approved trial per client group
+
+Across all Orbilect brands, products and services: seven consecutive calendar days, up to 40 scheduled hours for one existing available specialist. No newly recruited dedicated hire and no automatic paid conversion.
+
+### Separate notice and cure periods
+
+Ordinary cancellation needs at least 30 calendar days’ written notice. An undisputed overdue invoice has a separate ten-calendar-day cure period, subject to written extensions and mandatory requirements.
+
+### A documented closing settlement
+
+Earned fees plus one applicable capped adjustment, approved extras and taxes, less credits and verified payments. Ordinary two-month and default three-month adjustments are alternatives. Quarterly arrears commonly results in a closing invoice.
+
+[Staffing Terms](https://orbilectseo.com/terms-and-conditions#staffing-and-delivery) · [Staffing Privacy](https://orbilectseo.com/privacy-policy#offshore-staffing-privacy) · [Settlement and refunds](https://orbilectseo.com/terms-and-conditions#staffing-settlement)
+
+An enquiry is not a staffing contract. Separate signed terms govern appointment, trial approval, deliverable ownership, access and any regulated work. Existing contracts are not changed by a website update.
+
 Staffing faqs
 
 ## Staffingfrequently asked questions
@@ -181,7 +211,7 @@ Tell us your time zone and how much overlap you need. We confirm the schedule an
 
 **Where will the specialist work?**
 
-Your specialist works from our office using an approved workstation. Personal electronic devices, pens, and paper are prohibited in the work area.
+Specialists work in Karachi, Pakistan. The staffing agreement requires approved workstations and production-floor device/paper restrictions, with necessary controlled exceptions documented and approved.
 
 **Can we work directly with our specialist?**
 
@@ -194,6 +224,30 @@ You authorize the accounts and permissions needed for the role. We agree on any 
 **What if the specialist isn’t the right fit or we need to end the engagement?**
 
 Tell us what isn’t working so we can review the issue with you. Any replacement, notice, billing, and handover arrangements follow the signed staffing agreement.
+
+**How are annual staffing fees billed?**
+
+The paid term is 12 calendar months with four payments quarterly in arrears, each for three completed service months on the dates agreed in Schedule A. Published monthly equivalents are estimates, not monthly invoices or annual prepayment.
+
+**Can each brand or division receive another seven-day trial?**
+
+No. One approved trial per client group applies across all Orbilect brands, products and services. It uses existing available workforce for seven consecutive calendar days, up to 40 scheduled hours for one specialist, and never converts automatically to a paid contract.
+
+**Is cancellation notice the same as the payment cure period?**
+
+No. Ordinary cancellation needs at least 30 calendar days’ written notice. Undisputed overdue invoices have a separate ten-calendar-day cure period, subject to approved written extensions and mandatory requirements.
+
+**How is the closing staffing settlement calculated?**
+
+Earned base plus one applicable capped adjustment, approved extras and taxes, less credits and verified payments. Ordinary two-month and default three-month adjustments are alternatives, each capped by the remaining unearned annual fixed-base commitment. Quarterly arrears commonly produces a closing invoice. Existing contracts and mandatory rights remain effective.
+
+**How do you handle staffing refund requests?**
+
+Email refunds@orbilectseo.com with evidence and agreement/invoice references. Finance provides a written reconciliation. Targets: acknowledgement within two working days, decision or substantive update within ten working days after necessary evidence is available, and initiation of an approved refund within 14 calendar days of written approval or sooner where required.
+
+**Does zero avoidable downtime guarantee uninterrupted service?**
+
+No. It is an operational target during contracted coverage. Working hours, backup, replacements, escalation and any service credits depend on the signed scope; one specialist does not provide 24/7 coverage.
 
 **What customer support roles can I offshore?**
 
@@ -209,11 +263,9 @@ Yes. Tell us the markets, languages, channels, and hours you need. We assess wri
 
 Request a proposal
 
-## Get found by the customers already searching for you
+## Discuss the role your team needs
 
-Tell us what you sell, who you want to reach, and where growth has stalled. We’ll use that context to recommend a starting point for your website. Monthly SEO plans start at $1,200.
-
-See which searches your competitors show up for and where your site has room to grow.
+Share the role, skills, working hours and desired start date. We will discuss a tailored quote and hiring plan. An enquiry does not reserve a candidate, start a trial or accept a 12-month contract.
 
 ---
 

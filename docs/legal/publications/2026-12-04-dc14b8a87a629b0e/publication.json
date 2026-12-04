@@ -1,0 +1,13 @@
+{
+  "release": {
+    "status": "published",
+    "version": "staffing-v37",
+    "contentVersion": "dc14b8a87a629b0e",
+    "lastUpdated": "2026-12-04",
+    "termsVersion": "terms-staffing-v37-dc14b8a87a629b0e",
+    "privacyVersion": "privacy-staffing-v37-dc14b8a87a629b0e"
+  },
+  "sourceSha256": "dc14b8a87a629b0e2512db2f7b31fd70a796099318d8fca26730fa3968454846",
+  "guideReference": "OS-STF-2026-1203",
+  "note": "Publication requested by user. This record does not certify provider regions, retention periods or other unverified operating facts."
+}

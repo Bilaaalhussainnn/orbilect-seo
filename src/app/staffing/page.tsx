@@ -1,3 +1,4 @@
+import { StaffingPolicySummary } from "./staffing-policy-summary";
 import PageStructuredData from "@/components/seo/page-data";
 import { staffingLocations } from "@/lib/site-identity";
 import { pageSeo } from "@/lib/orbilect-search";
@@ -71,8 +72,9 @@ export default function StaffingPage() {
       <StaffingOverview standalone />
     <OffshoreSections />
     <CustomerSupportOffshoring />
+    <StaffingPolicySummary />
     <StaffingFaq />
-    <StaffingFinalCta />
+    <StaffingFinalCta formSource="staffing-proposal" />
       </main>
   );
 }

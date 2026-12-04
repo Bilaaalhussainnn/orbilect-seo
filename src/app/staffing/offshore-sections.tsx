@@ -42,9 +42,10 @@ export function OffshoreSections() {
             <h3>Office and access rules</h3>
             <p>Personal electronic devices, pens, and paper are prohibited in the work area. Your specialist uses an approved workstation, works within the access you grant, and follows the handling instructions agreed for your project. Your designated contact can request changes to access or ask for it to be removed.</p>
           </aside>
-          <Link className={styles.cta} href="/contact?request=Offshore%20staffing%20brief#request-proposal" data-orbilect-cta="black"><span data-orbilect-cta-icon="" aria-hidden="true" />
+          <Link className={styles.cta} href="/contact?service=Dedicated%20Offshore%20Staffing&request=Offshore%20staffing%20brief#request-proposal" data-orbilect-cta="black"><span data-orbilect-cta-icon="" aria-hidden="true" />
             Send us your role brief 
           </Link>
+          <p><Link href="/terms-and-conditions#staffing-and-delivery">Staffing Terms</Link> · <Link href="/privacy-policy#offshore-staffing-privacy">Staffing Privacy</Link></p>
         </div>
       </section>
 

@@ -1,3 +1,5 @@
+import { staffingPrivacySections, staffingTermsSections, staffingPolicyTables } from "@/lib/policies/staffing-content";
+import release from "@/lib/policies/release.json";
 import PageStructuredData from "@/components/seo/page-data";
 import { businessDescription, pakistanAddress, staffingLocations } from "@/lib/site-identity";
 import { chequePaymentPolicy, paymentMethods, projectRefund, promotionalPayment, recurringSchedule, refundTiming, standardAdvance, standardBalance } from "@/lib/payment-policy";
@@ -39,7 +41,7 @@ const privacy: readonly LegalSection[] = [
     [
       businessDescription,
       "Our New York business address is 450 Park Avenue, Suite 2800, New York, NY 10022, United States.",
-      "Orbilect SEO is a brand of Orbilect Labs, whose other brands include Orbilect CX, Orbilect Reviews and Orbilect Create. This notice covers personal information handled through orbilectseo.com and related client communications. Your proposal or invoice identifies the contracting entity. The signed NDA and service agreement set out the confidentiality and service terms.",
+      "Orbilect SEO is a brand of ORBILECT LABS (PRIVATE) LIMITED. Other brands include Orbilect CX, Orbilect Reviews and Orbilect Create. This notice covers personal information handled through orbilectseo.com and related communications; it does not permit automatic sharing across brands. The staffing sections identify our delivery location and information-handling responsibilities.",
       "For privacy questions or requests about your information, email info@orbilectseo.com. Our public contact details are also available on the Contact page."
     ]
   ],
@@ -84,7 +86,7 @@ const privacy: readonly LegalSection[] = [
     ["Staffing", "and safeguards"],
     [
       "We use business contact details, job requirements, candidate assessment results and interview feedback to arrange offshore staffing, supervise delivery and coordinate handoff. Clients receive relevant shortlisted profiles and can interview and select their assigned specialist. We provide a client-shareable copy of the appointment letter with unnecessary personal data removed.",
-      "For staffing, the written agreement sets an annual rate billed monthly. Early exit generally requires one month’s written notice. We use the effective end date and payment records to calculate unused prepaid staffing months and return amounts due under the agreement.",
+      "Staffing enquiries and service records follow the information-handling provisions below. Fees, notices and settlement are explained in the staffing Terms.",
       "Assigned staff use approved workstations at a disclosed Orbilect office. Personal phones, smartwatches, other personal electronics, pens and paper are prohibited on the production floor. These controls reduce risk and form part of our data-handling safeguards.",
       "Grant named agents only the work permissions they need. For example, a social media specialist can receive permissions to post and reply to comments while you retain control of billing and administrator settings. Use a secure invitation or access-sharing method. We remove access no longer needed and handle return or deletion under the applicable agreement and law.",
       "Where we process data on behalf of a client, we follow documented instructions and the applicable data-processing terms. Before granting offshore access, the parties identify locations and any safeguards required for international transfers."
@@ -190,7 +192,7 @@ const privacy: readonly LegalSection[] = [
     "changes",
     ["Policy updates", "and questions"],
     [
-      "We may update this policy when our services, providers, or practices change. The current policy is published on this page. If you have questions about a change or how your information is handled, email info@orbilectseo.com."
+      "We reserve the right to revise this published Privacy Policy as our services, providers, processes or legal requirements change, without seeking individual approval or holding a separate discussion with every visitor. The current version and Last updated date are published here. Where law requires advance notice, information or consent for a material change or new processing purpose, we will meet those requirements before the affected processing. This clause does not waive privacy rights or authorize incompatible reuse of information. Email info@orbilectseo.com for the latest policy and an explanation relevant to your information."
     ]
   ]
 ];
@@ -207,7 +209,7 @@ const terms: readonly LegalSection[] = [
     ["Your project", "agreement"],
     [
       businessDescription,
-      "Orbilect SEO is a brand of Orbilect Labs. Its other brands include Orbilect CX, Orbilect Reviews and Orbilect Create. Our New York business address is 450 Park Avenue, Suite 2800, New York, NY 10022, United States.",
+      "Orbilect SEO is a brand of ORBILECT LABS (PRIVATE) LIMITED, the staffing contracting entity. Its delivery address is Ground Floor, No. 37, Block 39, Defence Garden, DHA Phase 1, Karachi, Sindh, Pakistan. Other brands include Orbilect CX, Orbilect Reviews and Orbilect Create. The New York address below is a business contact address, not the staffing delivery location.",
       "Both parties sign a mutual NDA before project work starts. All service terms are documented in our signed service agreement and any incorporated statement of work, accepted proposal or written addendum. The NDA covers confidentiality and permitted use. Your signed documents identify the contracting entity and the project-specific obligations.",
       "If an agreed project term differs from these general terms, the signed project documents govern that project to the extent permitted by applicable law. Mandatory legal rights apply."
     ]
@@ -226,25 +228,6 @@ const terms: readonly LegalSection[] = [
     [
       "A free audit is a preliminary review based on the public site and information you provide. It can identify priorities in indexing, site structure and content. The full project scope, level of access, schedule and commercial terms are established in writing before paid work begins.",
       "Website copy, chatbot replies and indicative pricing are general information. If you receive an estimate or automated response, ask the project team to confirm the scope, terms and policy commitments before making a decision."
-    ]
-  ],
-  [
-    "staffing-and-delivery",
-    ["Offshore", "staffing"],
-    [
-      staffingLocations,
-      "Staffing engagements use an agreed annual rate and a 12-month staffing arrangement with monthly invoicing. The agreement identifies the employer or contracting party, supervised office, schedule, deliverables, reporting, fees, and replacement and handoff responsibilities.",
-      "You can end the engagement early with at least one month’s written notice. Fees remain due for staffing delivered through the effective end date. We refund unused prepaid months after that date without a separate early-exit penalty. For example, if you prepaid 12 months and the engagement ends after month three with proper notice, we refund the nine unused months. If you pay monthly, future unused months are not billed.",
-      "The exit process helps us transition the specialist and prepare your handoff. Direct refund requests and supporting receipts to refunds@orbilectseo.com. We confirm the unused period and amounts in writing."
-    ]
-  ],
-  [
-    "offshore-staffing-terms",
-    ["Supervision", "and transparency"],
-    [
-      "We tell you which Orbilect office your specialist works from and who supervises the operation. You can interview the shortlisted candidates and make the final selection. We send a client-shareable copy of the appointment letter with personal information redacted as needed.",
-      "Your designated team can communicate directly with the specialist through agreed calls and work channels. You provide authorized, task-limited access for the assignment. Staff use approved workstations. Personal phones, smartwatches, other personal electronics, pens and paper are prohibited on the production floor.",
-      "The signed NDA, staffing agreement and any applicable data-processing addenda cover confidentiality, escalation, cross-border data access and the return or deletion of data. We coordinate access removal and handoff at the end of the assignment."
     ]
   ],
   [
@@ -276,7 +259,7 @@ const terms: readonly LegalSection[] = [
       "Where available, direct debit requires your separate authorization for the amount or calculation method and the scheduled calendar date. We communicate the next due date and any change to it under the authorization and applicable rules.",
       "Payment is due on day 30. Day 31 is the calendar day after the stated due date and is the final grace day. From day 32, a late fee can apply only if the signed agreement specifies the amount or calculation and applicable law permits it. A bona fide disputed amount is handled under the dispute process and applicable law.",
       "We may suspend or terminate affected services for unresolved nonpayment, including without additional notice where the signed agreement and applicable law allow. Any legally required notice or opportunity to remedy still applies. You remain responsible for undisputed fees already due.",
-      "We may revise published prices for future work and quotes. For recurring services, we provide at least one month’s advance notice of a price change, subject to the signed agreement and applicable law. You may decline the new rate and end the recurring service on the stated notice terms without a separate early-exit penalty. Give at least one month’s written notice before ending recurring service, including staffing. Cancelling a direct debit does not settle charges already due."
+      "We may revise published prices for future work and quotes. For recurring services, we provide at least one month’s advance notice of a price change, subject to the signed agreement and applicable law. You may decline the new rate and end the recurring service on the stated notice terms without a separate early-exit penalty. For these non-staffing recurring services, give at least one month’s written notice before ending service. Cancelling a direct debit does not settle charges already due."
     ]
   ],
   [
@@ -302,7 +285,7 @@ const terms: readonly LegalSection[] = [
     [
       projectRefund,
       "For a deliverable without credentials, the 14-day review window begins on the documented final handoff. The review period is for checking the delivered product against the agreed scope. Please tell us promptly what falls short so we can address it.",
-      "Send all refund requests to refunds@orbilectseo.com with your name, company, invoice or project reference, payment receipt, affected deliverables and a short explanation. Leave full card and bank access details out of the email. Staffing prepayment refunds follow the staffing terms above. Promotional purchases follow the separate offer terms.",
+      "Send all refund requests to refunds@orbilectseo.com with your name, company, invoice or project reference, payment receipt, affected deliverables and a short explanation. Leave full card and bank access details out of the email. Staffing settlement, closing invoices and any refunds follow the staffing-specific terms above. Promotional purchases follow the separate offer terms.",
       refundTiming,
       "We normally refund to the original payment method, unless the applicable rules or a documented agreement require another method."
     ]
@@ -404,7 +387,7 @@ const terms: readonly LegalSection[] = [
     ["Privacy", "and updates"],
     [
       "Our Privacy Policy explains how we handle enquiries, use cookies, and manage newsletter subscriptions. You can opt out of marketing emails through the unsubscribe option or by emailing us from the subscribed address.",
-      "Updates to these website terms apply as stated when published. Changes to an existing project agreement follow the process in that agreement."
+      "We reserve the right to revise our published policies and Terms for future use or new engagements without seeking individual approval or discussing each revision separately. The latest version and Last updated date are published on this website; contact info@orbilectseo.com for current terms before commissioning work. Required notices, mandatory rights and the valid change process for an already accepted agreement still apply. A website revision alone does not retrospectively change signed fees, settlement rights or other accepted contractual commitments."
     ]
   ]
 ];
@@ -417,14 +400,50 @@ function linkedText(text: string) {
   );
 }
 
+export function getLegalSections(kind: "privacy" | "terms"): readonly LegalSection[] {
+  const isPrivacy = kind === "privacy";
+  const sections: readonly LegalSection[] = isPrivacy
+    ? privacy.flatMap<LegalSection>(section => {
+        const [id, title, paragraphs] = section;
+        if (id === "offshore-staffing-privacy") return [...staffingPrivacySections];
+        if (id === "investment-and-promotions") return [[id, ["Billing", "information"], [
+          ...paragraphs.filter(text => /^(When you request a quote|If you authorize direct debit|We use the information you submit)/.test(text)),
+          "Commercial payment, cancellation and refund obligations are set out in the Terms. This Privacy Policy explains the handling of the associated information.",
+        ]]] as LegalSection[];
+        if (id === "platforms-and-communications") return [[id, title, [
+          "Hostinger provides this website’s hosting. The site supports Supabase for configured enquiry/reporting storage and Resend for configured notifications/transcripts. The use of each configured feature depends on the service and permissions involved. Staffing delivery tools, payment routes and any provider access must be separately identified and approved for the assignment; contact us for information relevant to your records.",
+          paragraphs[1],
+        ]]] as LegalSection[];
+        if (id === "purposes") return [[id, title, [paragraphs[0], paragraphs[1],
+          "We use information for the purposes described in this notice and as permitted by the law applicable to the actual processing. The relevant lawful ground and rights depend on that purpose and jurisdiction; contact info@orbilectseo.com for the explanation applicable to your information. Consent, where relied on, can be withdrawn for future processing. A website enquiry is not blanket consent to unrelated processing, monitoring, marketing or AI use.",
+        ]]] as LegalSection[];
+        return [section];
+      })
+    : terms.flatMap<LegalSection>(section => {
+        const [id, title, paragraphs] = section;
+        if (id === "campaign-and-website-accounts") return [...staffingTermsSections, section];
+        if (id === "offshore-staffing-terms") return [];
+        if (id === "fees" || id === "recurring-and-late-payments" || id === "refunds") return [[id, title, [
+          "The general project/recurring-service provisions in this section do not replace the staffing-specific quarterly-in-arrears billing, cure, settlement and refund terms above. Existing signed agreements change only through their valid variation process.",
+          ...paragraphs,
+        ]]] as LegalSection[];
+        return [section];
+      });
+  return sections;
+}
+
 export default function LegalPage({ kind }: { kind: "privacy" | "terms" }) {
   const isPrivacy = kind === "privacy";
-  const sections = isPrivacy ? privacy : terms;
+  const sections = getLegalSections(kind);
   return (
     <main className={articleStyles.page + " " + styles.page}>
       <PageStructuredData route={isPrivacy ? "/privacy-policy" : "/terms-and-conditions"} />
       <LegalHero isPrivacy={isPrivacy} />
-      <p className={styles.reviewed}>Updated <time dateTime="2026-11-28">28 November 2026</time></p>
+      <p className={styles.reviewed} data-policy-version={isPrivacy ? release.privacyVersion : release.termsVersion}>
+        Last updated{" "}
+        <time dateTime={release.lastUpdated}>{new Intl.DateTimeFormat("en-GB", { dateStyle: "long", timeZone: "UTC" }).format(new Date(release.lastUpdated + "T12:00:00Z"))}</time>
+      </p>
+      <p className={styles.reviewed}>For the latest policies and staffing quotation, contact <a href="mailto:info@orbilectseo.com">info@orbilectseo.com</a>.</p>
       <div className={articleStyles.layout}>
         <ArticleSidebar
           contentsLabel="On this page"
@@ -438,6 +457,13 @@ export default function LegalPage({ kind }: { kind: "privacy" | "terms" }) {
               {paragraphs.map(paragraph => paragraph === chequePaymentPolicy
                 ? <p key={paragraph} className={styles.chequeNotice}><strong>{paragraph}</strong></p>
                 : <p key={paragraph}>{linkedText(paragraph)}</p>)}
+              {!isPrivacy && staffingPolicyTables[id]?.map(table => <div key={table.caption} className={styles.tableWrap} role="region" aria-label={table.caption} tabIndex={0}>
+                <table className={styles.policyTable}>
+                  <caption>{table.caption}</caption>
+                  <thead><tr>{table.columns.map(column => <th key={column} scope="col">{column}</th>)}</tr></thead>
+                  <tbody>{table.rows.map(row => <tr key={row[0]}>{row.map((cell, index) => index === 0 ? <th key={index} scope="row">{cell}</th> : <td key={index}>{cell}</td>)}</tr>)}</tbody>
+                </table>
+              </div>)}
               {(id === "who-we-are" || id === "agreement") && (
                 <>
                   <p>
@@ -454,6 +480,8 @@ export default function LegalPage({ kind }: { kind: "privacy" | "terms" }) {
                 </>
               )}
               {id === "estimates" && <p><a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo">Read Google Search Central’s guide to hiring an SEO</a>.</p>}
+              {id.startsWith("staffing-") && <p><Link href={isPrivacy ? "/terms-and-conditions#staffing-and-delivery" : "/privacy-policy#offshore-staffing-privacy"}>{isPrivacy ? "Read the staffing service terms" : "Read how staffing information is handled"}</Link> · <Link href="/staffing">Explore staffing</Link></p>}
+              {id === "offshore-staffing-privacy" && <p><Link href="/terms-and-conditions#staffing-and-delivery">Read the staffing service terms</Link></p>}
               {id === "investment-and-promotions" && <p><Link href="/terms-and-conditions#fees">Read the full payment terms</Link>.</p>}
               {id === "reviews-and-communications" && <p><Link href="/terms-and-conditions#confidentiality">Read the mutual NDA and confidentiality terms</Link>.</p>}
               {id === "orbilect-os" && <p><a href="https://orbilectlabs.com/" target="_blank" rel="noopener noreferrer">Contact Orbilect Labs about a similar internal workspace</a>.</p>}

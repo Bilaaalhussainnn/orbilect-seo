@@ -1,3 +1,4 @@
+import { staffingPolicyAnswer } from "../policies/staffing-answer";
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import type { Reply } from "./answers";
@@ -46,15 +47,14 @@ export function policyPassage(href: string, ...phrases: string[]): Reply {
 export function findPolicyAnswer(question: string, previous: string): Reply | undefined {
   const followup = /\b(?:it|that|those|there|them|too|still)\b/.test(question) || tokens(question).length <= 4;
   const context = followup ? question + " " + previous : question;
+  const staffing = staffingPolicyAnswer(question, context);
+  if (staffing) return staffing;
   const ai = /\b(?:agentic ai|ai agents?|openai|chatgpt|third[- ]party api|api fees?|api usage)\b/;
   if (ai.test(context) && /\b(?:cost\w*|price|pricing|pay|fees?|charg\w*|bill\w*|quote|includ\w*|expensive|how much|separately|extra|markups?)\b/.test(question)) {
     return policyPassage(termsPath + "#agentic-ai-fees", "agentic ai development costs more", "provider’s usage, subscription and licensing charges");
   }
   if (/\b(?:card number|cvv|cvc|security code|last four digits|full card|card details|card pin)\b/.test(question)) {
     return policyPassage(termsPath + "#fees", "staff never ask");
-  }
-  if (/\b(?:refund|money back)\w*/.test(question) && /\b(?:staffing|offshor\w*|unused months|prepaid months)\b/.test(context)) {
-    return policyPassage(termsPath + "#staffing-and-delivery", "we refund unused prepaid months");
   }
   if (/\b(?:when|how long|processing|how soon)\b/.test(question) && /\brefund\w*\b/.test(context) &&
     /\b(?:approv\w*|bank|statement|credit|process\w*|appear\w*)\b/.test(question)) {

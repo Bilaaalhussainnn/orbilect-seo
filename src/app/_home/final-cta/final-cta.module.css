@@ -333,3 +333,6 @@
   border-color: #004aad;
   color: #fff;
 }
+
+.policyNotice{font-size:1rem;line-height:1.65;overflow-wrap:anywhere}
+.policyNotice a{color:inherit;text-decoration:underline;text-underline-offset:3px}

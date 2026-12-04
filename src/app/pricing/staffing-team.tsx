@@ -23,7 +23,7 @@ export function StaffingTeam({ roles, standalone }: { roles: string[][]; standal
   const profile = profiles[role as keyof typeof profiles];
   const Icon = profile?.icon ?? Users;
   const href = standalone
-    ? "/contact?request=" + encodeURIComponent(role + " staffing enquiry") + "#request-proposal"
+    ? "/contact?service=Dedicated%20Offshore%20Staffing&request=" + encodeURIComponent(role + " staffing enquiry") + "#request-proposal"
     : "/staffing";
 
   return (
@@ -74,6 +74,7 @@ export function StaffingTeam({ roles, standalone }: { roles: string[][]; standal
               {standalone ? "Discuss this role" : "Explore Dedicated Marketing Teams"}
               
             </Link>
+            <p><Link href="/terms-and-conditions#staffing-and-delivery">Staffing Terms</Link> · <Link href="/privacy-policy#offshore-staffing-privacy">Staffing Privacy</Link></p>
           </div>
         </div>
       </div>

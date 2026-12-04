@@ -275,7 +275,7 @@ Staffing and careers
 
 ## Build your team or join ours
 
-Offshore specialists work from Pakistan and Qatar. Pakistan is our primary delivery base, which helps keep staffing costs competitive.
+Staffing specialists work from Karachi, Pakistan only. The signed scope identifies coverage, authorized access and any provider processing locations.
 
 ### Offshore staffing
 

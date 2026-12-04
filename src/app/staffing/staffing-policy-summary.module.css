@@ -1,0 +1,8 @@
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.grid article{min-width:0;border-top:1px solid #d4deeb;padding-top:16px}
+.grid h3{font-size:1rem;line-height:1.4;margin:0 0 10px}
+.grid p,.links,.note{font-size:1rem;line-height:1.7;overflow-wrap:anywhere}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.links a{color:#004aad;min-height:44px;display:inline-flex;align-items:center}
+.note{max-width:90ch;color:#435164}
+@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}}

@@ -12,4 +12,4 @@ export const pakistanWhatsApp = {
   display: "+92 309 215 2810",
 };
 
-export const staffingLocations = "Offshore specialists work from Pakistan and Qatar. Pakistan is our primary delivery base, which helps keep staffing costs competitive.";
+export const staffingLocations = "Staffing specialists work from Karachi, Pakistan only. The signed scope identifies coverage, authorized access and any provider processing locations.";

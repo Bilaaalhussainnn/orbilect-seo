@@ -1,4 +1,6 @@
 "use client";
+import Link from "next/link";
+import { isStaffingService } from "@/lib/policies/staffing-enquiry";
 
 import { useState, type FormEvent, type ReactNode } from "react";
 import { ArrowUpRight, Compass, Search, Target } from "lucide-react";
@@ -33,6 +35,9 @@ export default function FinalCta({
   formSource?: LeadSource;
 } = {}) {
   const [active, setActive] = useState(0);
+  const initialService = formSource === "staffing-proposal" ? "Dedicated Offshore Staffing" : "";
+  const [selectedService, setSelectedService] = useState(initialService);
+  const staffing = isStaffingService(selectedService);
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
 
   const [error, setError] = useState("");
@@ -59,6 +64,7 @@ export default function FinalCta({
       setReceipt(await submitLead(form, source, window.location.pathname));
 
       form.reset();
+      setSelectedService(initialService);
       setStatus("success");
     } catch (error) {
       setError(error instanceof Error ? error.message : "Please try again.");
@@ -74,13 +80,15 @@ export default function FinalCta({
         <div>
           <p data-site-eyebrow="" data-reveal="off">{"Request a proposal"}</p>
           <h2 data-site-heading="" id="proposal-heading" data-orbilect-title="">
-            {contactDetails ? (
+            {staffing ? (
+              <>Discuss the role <span>your team needs</span></>
+            ) : contactDetails ? (
               <>Tell us about <span>your business</span></>
             ) : (
               <>Get found by the customers <span>already searching for you</span></>
             )}
           </h2>
-          {contactDetails ?? (
+          {staffing ? <p className={styles.intro}>Share the role, skills, working hours and desired start date. We will discuss a tailored quote and hiring plan. An enquiry does not reserve a candidate, start a trial or accept a 12-month contract.</p> : contactDetails ?? (
           <>
           <p className={styles.intro}>
             Tell us what you sell, who you want to reach, and where growth has stalled.
@@ -141,7 +149,7 @@ export default function FinalCta({
             </label>
             <label>
               Service
-              <select name="service" defaultValue="" required>
+              <select name="service" defaultValue={initialService} onChange={event => setSelectedService(event.target.value)} required>
                 <option value="" disabled>Select a service</option>
                 {proposalServices.map((service) => <option key={service}>{service}</option>)}
               </select>
@@ -150,6 +158,10 @@ export default function FinalCta({
               Tell us how can we help you with?
               <textarea name="message" rows={4} required maxLength={2000} />
             </label>
+          </div>
+
+          <div className={styles.policyNotice}>
+            <p>We use your details to respond to this request. Read our <Link href="/privacy-policy">Privacy Policy</Link>{staffing && <> and <Link href="/terms-and-conditions#staffing-and-delivery">Staffing Terms</Link></>}. Do not send passwords or sensitive client/candidate files here.</p>
           </div>
 
           <button

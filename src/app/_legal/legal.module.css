@@ -109,3 +109,10 @@
 /* End Interactive legal heroes */
 
 .reviewed{width:min(1280px,calc(100% - 36px));margin:20px auto;color:#4b586c;font-size:12px}
+
+.tableWrap{max-width:100%;overflow-x:auto;margin:20px 0;outline-offset:3px}
+.policyTable{width:100%;border-collapse:collapse;font-size:1rem;line-height:1.55}
+.policyTable caption{text-align:left;font-weight:600;color:#004aad;padding-bottom:12px}
+.policyTable th,.policyTable td{padding:12px;border:1px solid #d9e0e9;text-align:left;vertical-align:top}
+.policyTable thead th{background:#f1f5fa}
+.reviewed a{color:#004aad}

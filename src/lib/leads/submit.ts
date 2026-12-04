@@ -14,6 +14,7 @@ export async function submitLead(form: HTMLFormElement, source: LeadSource, page
   try {
     response = await fetch("/api/inquiries", {
       method: "POST",
+      signal: AbortSignal.timeout(12_000),
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ ...payload, id }),
     });
